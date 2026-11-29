@@ -2361,6 +2361,7 @@
                                         <ComboBoxItem x:Uid="LanguageSystem" Content="Automático (sistema)" Tag="system"/>
                                         <ComboBoxItem x:Uid="LanguagePtBR" Content="Português (Brasil)" Tag="pt-BR"/>
                                         <ComboBoxItem x:Uid="LanguageEnUS" Content="English (United States)" Tag="en-US"/>
+                                        <ComboBoxItem x:Uid="LanguageZhCN" Content="简体中文 (中国大陆)" Tag="zh-CN"/>
                                     </ComboBox>
                                 </Grid>
                             </Border>

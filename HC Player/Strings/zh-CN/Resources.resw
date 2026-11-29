@@ -1,0 +1,4203 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="LanguageApplyHint.Text" xml:space="preserve">
+    <value>重启 HC Player 后生效</value>
+  </data>
+  <data name="LanguageDescription.Text" xml:space="preserve">
+    <value>使用 Windows 语言或指定的偏好语言</value>
+  </data>
+  <data name="LanguageEnUS.Content" xml:space="preserve">
+    <value>English (United States)</value>
+  </data>
+  <data name="LanguagePtBR.Content" xml:space="preserve">
+    <value>Português (Brasil)</value>
+  </data>
+  <data name="LanguageZhCN.Content" xml:space="preserve">
+    <value>简体中文 (中国大陆)</value>
+  </data>
+  <data name="LanguageSystem.Content" xml:space="preserve">
+    <value>自动（跟随系统）</value>
+  </data>
+  <data name="LanguageTitle.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SettingsB001.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="SettingsB002.Text" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="SettingsB003.Text" xml:space="preserve">
+    <value>始终置顶</value>
+  </data>
+  <data name="SettingsB004.Text" xml:space="preserve">
+    <value>让播放器始终显示在其他窗口之上</value>
+  </data>
+  <data name="SettingsB005.Text" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="SettingsB006.Text" xml:space="preserve">
+    <value>连续播放</value>
+  </data>
+  <data name="SettingsB007.Text" xml:space="preserve">
+    <value>播放结束后自动播放下一个本地文件</value>
+  </data>
+  <data name="SettingsB008.Text" xml:space="preserve">
+    <value>单击视频播放/暂停</value>
+  </data>
+  <data name="SettingsB009.Text" xml:space="preserve">
+    <value>单击视频画面即可切换播放与暂停</value>
+  </data>
+  <data name="SettingsB010.Text" xml:space="preserve">
+    <value>续播</value>
+  </data>
+  <data name="SettingsB011.Text" xml:space="preserve">
+    <value>可从上次中断处继续播放最近 10 个媒体文件</value>
+  </data>
+  <data name="SettingsB012.Text" xml:space="preserve">
+    <value>精确定位</value>
+  </data>
+  <data name="SettingsB013.Text" xml:space="preserve">
+    <value>提高拖动进度时的定位精度</value>
+  </data>
+  <data name="SettingsB014.Text" xml:space="preserve">
+    <value>保留最后一帧</value>
+  </data>
+  <data name="SettingsB015.Text" xml:space="preserve">
+    <value>播放结束后保留视频画面</value>
+  </data>
+  <data name="SettingsB016.Text" xml:space="preserve">
+    <value>硬件加速</value>
+  </data>
+  <data name="SettingsB017.Text" xml:space="preserve">
+    <value>使用 GPU 解码视频</value>
+  </data>
+  <data name="SettingsB018.Text" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="SettingsB019.Text" xml:space="preserve">
+    <value>音轨语言优先级</value>
+  </data>
+  <data name="SettingsB020.Text" xml:space="preserve">
+    <value>首选语言，按优先级排序</value>
+  </data>
+  <data name="SettingsB021.Text" xml:space="preserve">
+    <value>适用于：下一个视频</value>
+  </data>
+  <data name="SettingsB022.Text" xml:space="preserve">
+    <value>初始音量</value>
+  </data>
+  <data name="SettingsB023.Text" xml:space="preserve">
+    <value>100 表示保持原始音量，不做放大</value>
+  </data>
+  <data name="SettingsB024.Text" xml:space="preserve">
+    <value>外部音轨</value>
+  </data>
+  <data name="SettingsB025.Text" xml:space="preserve">
+    <value>自动查找名称相近的音频文件</value>
+  </data>
+  <data name="SettingsB026.Text" xml:space="preserve">
+    <value>适用于：下一个视频</value>
+  </data>
+  <data name="SettingsB027.Text" xml:space="preserve">
+    <value>音量上限</value>
+  </data>
+  <data name="SettingsB028.Text" xml:space="preserve">
+    <value>限制音量不超过原始音量</value>
+  </data>
+  <data name="SettingsB029.Text" xml:space="preserve">
+    <value>音调校正</value>
+  </data>
+  <data name="SettingsB030.Text" xml:space="preserve">
+    <value>变速播放时保持自然音调</value>
+  </data>
+  <data name="SettingsAudioChannelsTitle.Text" xml:space="preserve">
+    <value>音频声道</value>
+  </data>
+  <data name="SettingsAudioChannelsDescription.Text" xml:space="preserve">
+    <value>设定允许的输出声道布局</value>
+  </data>
+  <data name="SettingsAudioChannelsAuto.Content" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="SettingsAudioChannelsStereo.Content" xml:space="preserve">
+    <value>立体声</value>
+  </data>
+  <data name="SettingsAudioChannels51.Content" xml:space="preserve">
+    <value>环绕声（最高 5.1）</value>
+  </data>
+  <data name="SettingsAudioChannels71.Content" xml:space="preserve">
+    <value>环绕声（最高 7.1）</value>
+  </data>
+  <data name="SettingsAudioSpdifTitle.Text" xml:space="preserve">
+    <value>Dolby &amp; DTS 直通</value>
+  </data>
+  <data name="SettingsAudioSpdifDescription.Text" xml:space="preserve">
+    <value>将音频直接发送到所连接的设备</value>
+  </data>
+  <data name="SettingsAudioSpdifRequirement.Text" xml:space="preserve">
+    <value>需要兼容的功放或回音壁</value>
+  </data>
+  <data name="SettingsAudioSpdifOff.Content" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="SettingsAudioSpdifClassic.Content" xml:space="preserve">
+    <value>Dolby Digital / DTS</value>
+  </data>
+  <data name="SettingsAudioSpdifHomeTheater.Content" xml:space="preserve">
+    <value>家庭影院（HD）</value>
+  </data>
+  <data name="SettingsB031.Text" xml:space="preserve">
+    <value>输出设备</value>
+  </data>
+  <data name="SettingsB032.Text" xml:space="preserve">
+    <value>从 Windows 检测到的音频设备中选择</value>
+  </data>
+  <data name="SettingsB033.Text" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="SettingsB034.Text" xml:space="preserve">
+    <value>去色带</value>
+  </data>
+  <data name="SettingsB035.Text" xml:space="preserve">
+    <value>平滑压缩片源中的色彩断层（色带）</value>
+  </data>
+  <data name="SettingsB036.Text" xml:space="preserve">
+    <value>缩放、色彩与 HDR</value>
+  </data>
+  <data name="SettingsB037.Text" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="SettingsB038.Text" xml:space="preserve">
+    <value>视频缩小时使用的滤镜</value>
+  </data>
+  <data name="SettingsB039.Text" xml:space="preserve">
+    <value>色度缩放</value>
+  </data>
+  <data name="SettingsB040.Text" xml:space="preserve">
+    <value>用于放大色彩信息的滤镜</value>
+  </data>
+  <data name="SettingsB041.Text" xml:space="preserve">
+    <value>缩放质量</value>
+  </data>
+  <data name="SettingsB042.Text" xml:space="preserve">
+    <value>视频放大时使用的滤镜</value>
+  </data>
+  <data name="SettingsB043.Text" xml:space="preserve">
+    <value>Windows 色彩空间</value>
+  </data>
+  <data name="SettingsB044.Text" xml:space="preserve">
+    <value>告知 Windows 与显示器当前是 SDR 还是 HDR 色彩空间</value>
+  </data>
+  <data name="SettingsB045.Text" xml:space="preserve">
+    <value>HDR 色调映射</value>
+  </data>
+  <data name="SettingsB046.Text" xml:space="preserve">
+    <value>转换亮度与动态范围</value>
+  </data>
+  <data name="SettingsB047.Text" xml:space="preserve">
+    <value>减少可见的色彩断层</value>
+  </data>
+  <data name="SettingsB048.Text" xml:space="preserve">
+    <value>自定义着色器</value>
+  </data>
+  <data name="SettingsB049.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>更多着色器选项</value>
+  </data>
+  <data name="SettingsB050.Text" xml:space="preserve">
+    <value>移除全部着色器</value>
+  </data>
+  <data name="SettingsB051.Text" xml:space="preserve">
+    <value>将 GLSL 文件导入 gpu-next/libplacebo 渲染管线</value>
+  </data>
+  <data name="SettingsB052.Text" xml:space="preserve">
+    <value>导入不会改变画面：着色器默认停用，启用后才会生效</value>
+  </data>
+  <data name="SettingsB053.Text" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="SettingsB054.Text" xml:space="preserve">
+    <value>自动从导入的 Anime4K 文件中识别 Fast 与 HQ 方案</value>
+  </data>
+  <data name="SettingsB055.Text" xml:space="preserve">
+    <value>未检测到 Anime4K 着色器</value>
+  </data>
+  <data name="SettingsB056.Text" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="SettingsB057.Text" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="SettingsB058.Text" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="SettingsB059.Text" xml:space="preserve">
+    <value>尚未导入着色器</value>
+  </data>
+  <data name="SettingsB060.Text" xml:space="preserve">
+    <value>可选同步</value>
+  </data>
+  <data name="SettingsB061.Text" xml:space="preserve">
+    <value>D3D11 同步</value>
+  </data>
+  <data name="SettingsB062.Text" xml:space="preserve">
+    <value>将 D3D11 呈现同步到垂直消隐（VBlank）</value>
+  </data>
+  <data name="SettingsB063.Text" xml:space="preserve">
+    <value>显示同步</value>
+  </data>
+  <data name="SettingsB064.Text" xml:space="preserve">
+    <value>按检测到的显示器刷新率调整音频速率</value>
+  </data>
+  <data name="SettingsB065.Text" xml:space="preserve">
+    <value>帧插值</value>
+  </data>
+  <data name="SettingsB066.Text" xml:space="preserve">
+    <value>刷新率不一致时进行插帧</value>
+  </data>
+  <data name="SettingsB067.Text" xml:space="preserve">
+    <value>时域滤镜</value>
+  </data>
+  <data name="SettingsB068.Text" xml:space="preserve">
+    <value>启用时域插值时使用的滤镜</value>
+  </data>
+  <data name="SettingsB069.PlaceholderText" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="SettingsB070.Text" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="SettingsB071.Text" xml:space="preserve">
+    <value>字幕语言优先级</value>
+  </data>
+  <data name="SettingsB072.Text" xml:space="preserve">
+    <value>首选语言，按优先级排序</value>
+  </data>
+  <data name="SettingsB073.Text" xml:space="preserve">
+    <value>适用于：下一个视频</value>
+  </data>
+  <data name="SettingsB074.Text" xml:space="preserve">
+    <value>字幕混合</value>
+  </data>
+  <data name="SettingsB075.Text" xml:space="preserve">
+    <value>将字幕纳入帧处理流程</value>
+  </data>
+  <data name="SettingsB076.Text" xml:space="preserve">
+    <value>MKV 字幕预读</value>
+  </data>
+  <data name="SettingsB077.Text" xml:space="preserve">
+    <value>帮助 MKV 字幕在跳转后正确显示</value>
+  </data>
+  <data name="SettingsB078.Text" xml:space="preserve">
+    <value>适用于：下一个视频</value>
+  </data>
+  <data name="SettingsB079.Text" xml:space="preserve">
+    <value>修正时间轴</value>
+  </data>
+  <data name="SettingsB080.Text" xml:space="preserve">
+    <value>消除字幕行之间的细小空隙或重叠</value>
+  </data>
+  <data name="SettingsB081.Text" xml:space="preserve">
+    <value>加载外部字幕</value>
+  </data>
+  <data name="SettingsB082.Text" xml:space="preserve">
+    <value>查找名称相近的文件</value>
+  </data>
+  <data name="SettingsB083.Text" xml:space="preserve">
+    <value>适用于：下一个视频</value>
+  </data>
+  <data name="SettingsB084.Text" xml:space="preserve">
+    <value>文字颜色</value>
+  </data>
+  <data name="SettingsB085.Text" xml:space="preserve">
+    <value>无自带样式的文本字幕颜色</value>
+  </data>
+  <data name="SettingsB086.Text" xml:space="preserve">
+    <value>描边颜色</value>
+  </data>
+  <data name="SettingsB087.Text" xml:space="preserve">
+    <value>设定字符周围边框的颜色</value>
+  </data>
+  <data name="SettingsB088.Text" xml:space="preserve">
+    <value>描边大小</value>
+  </data>
+  <data name="SettingsB089.Text" xml:space="preserve">
+    <value>边框粗细；设为 0 则关闭描边</value>
+  </data>
+  <data name="SettingsB090.Text" xml:space="preserve">
+    <value>阴影偏移</value>
+  </data>
+  <data name="SettingsB091.Text" xml:space="preserve">
+    <value>阴影距离；设为 0 则关闭阴影</value>
+  </data>
+  <data name="SettingsB092.Text" xml:space="preserve">
+    <value>字间距</value>
+  </data>
+  <data name="SettingsB093.Text" xml:space="preserve">
+    <value>增加或减少字符之间的水平间距</value>
+  </data>
+  <data name="SettingsB094.Text" xml:space="preserve">
+    <value>描边模糊</value>
+  </data>
+  <data name="SettingsB095.Text" xml:space="preserve">
+    <value>对文字描边应用高斯模糊</value>
+  </data>
+  <data name="SettingsB096.Text" xml:space="preserve">
+    <value>图形字幕平滑</value>
+  </data>
+  <data name="SettingsB097.Text" xml:space="preserve">
+    <value>平滑像素化的 DVD/VobSub 字幕；可能增加处理开销</value>
+  </data>
+  <data name="SettingsB098.Text" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="SettingsB099.Text" xml:space="preserve">
+    <value>导入字体文件夹</value>
+  </data>
+  <data name="SettingsB100.Text" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="SettingsB101.Text" xml:space="preserve">
+    <value>字幕大小</value>
+  </data>
+  <data name="SettingsB102.Text" xml:space="preserve">
+    <value>调整播放器使用的字号</value>
+  </data>
+  <data name="SettingsB103.Text" xml:space="preserve">
+    <value>10 秒跳转按钮</value>
+  </data>
+  <data name="SettingsB104.Text" xml:space="preserve">
+    <value>在主控制栏显示 −10 与 +10 按钮</value>
+  </data>
+  <data name="SettingsB105.Text" xml:space="preserve">
+    <value>统计信息按钮</value>
+  </data>
+  <data name="SettingsB106.Text" xml:space="preserve">
+    <value>显示播放统计信息的入口</value>
+  </data>
+  <data name="SettingsB107.Text" xml:space="preserve">
+    <value>截图按钮</value>
+  </data>
+  <data name="SettingsB108.Text" xml:space="preserve">
+    <value>在“设置”旁显示截图快捷按钮</value>
+  </data>
+  <data name="SettingsB109.Text" xml:space="preserve">
+    <value>随机播放按钮</value>
+  </data>
+  <data name="SettingsB110.Text" xml:space="preserve">
+    <value>在主控制栏显示随机播放控件</value>
+  </data>
+  <data name="SettingsB111.Text" xml:space="preserve">
+    <value>媒体信息按钮</value>
+  </data>
+  <data name="SettingsB112.Text" xml:space="preserve">
+    <value>显示媒体技术信息的入口</value>
+  </data>
+  <data name="SettingsB113.Text" xml:space="preserve">
+    <value>卡片样式</value>
+  </data>
+  <data name="SettingsB114.Text" xml:space="preserve">
+    <value>设定“设置”、“媒体信息”与最近媒体卡片的外观样式</value>
+  </data>
+  <data name="SettingsB115.Text" xml:space="preserve">
+    <value>进度条样式</value>
+  </data>
+  <data name="SettingsB116.Text" xml:space="preserve">
+    <value>在 HC Player 与 Windows 11 两种样式之间选择</value>
+  </data>
+  <data name="SettingsB117.Content" xml:space="preserve">
+    <value>HC Player</value>
+  </data>
+  <data name="SettingsB118.Content" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="SettingsB119.Text" xml:space="preserve">
+    <value>章节详情</value>
+  </data>
+  <data name="SettingsB120.Text" xml:space="preserve">
+    <value>指向进度条时显示标题与时间</value>
+  </data>
+  <data name="SettingsB121.Text" xml:space="preserve">
+    <value>视频缩略图预览</value>
+  </data>
+  <data name="SettingsB122.Text" xml:space="preserve">
+    <value>指向进度条时显示视频画面</value>
+  </data>
+  <data name="SettingsB123.Text" xml:space="preserve">
+    <value>截图</value>
+  </data>
+  <data name="SettingsB124.Text" xml:space="preserve">
+    <value>截图格式</value>
+  </data>
+  <data name="SettingsB125.Text" xml:space="preserve">
+    <value>PNG 默认使用高位深</value>
+  </data>
+  <data name="SettingsB126.Text" xml:space="preserve">
+    <value>高位深</value>
+  </data>
+  <data name="SettingsB127.Text" xml:space="preserve">
+    <value>尽可能保留视频的位深</value>
+  </data>
+  <data name="SettingsB128.Text" xml:space="preserve">
+    <value>PNG 压缩</value>
+  </data>
+  <data name="SettingsB129.Text" xml:space="preserve">
+    <value>数值越大文件越小，但更耗 CPU、耗时更长；画质不变</value>
+  </data>
+  <data name="SettingsB130.Text" xml:space="preserve">
+    <value>截图文件夹</value>
+  </data>
+  <data name="SettingsB131.Text" xml:space="preserve">
+    <value>~/Pictures/HC Player Screenshots</value>
+  </data>
+  <data name="SettingsB132.Text" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="SettingsB133.Text" xml:space="preserve">
+    <value>文件名模板</value>
+  </data>
+  <data name="SettingsB134.Text" xml:space="preserve">
+    <value>设定每张截图生成的文件名</value>
+  </data>
+  <data name="SettingsB135.Text" xml:space="preserve">
+    <value>正在搜索 yt-dlp…</value>
+  </data>
+  <data name="SettingsB136.Text" xml:space="preserve">
+    <value>正在检查应用文件夹与 Windows PATH</value>
+  </data>
+  <data name="SettingsB137.Text" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="SettingsB138.Text" xml:space="preserve">
+    <value>选择可执行文件</value>
+  </data>
+  <data name="SettingsB139.Text" xml:space="preserve">
+    <value>正在搜索 JavaScript 运行时…</value>
+  </data>
+  <data name="SettingsB140.Text" xml:space="preserve">
+    <value>建议安装以获得完整的 YouTube 支持</value>
+  </data>
+  <data name="SettingsB141.Text" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="SettingsB142.Text" xml:space="preserve">
+    <value>选择 Deno</value>
+  </data>
+  <data name="SettingsB143.Text" xml:space="preserve">
+    <value>自定义配置</value>
+  </data>
+  <data name="SettingsB144.Text" xml:space="preserve">
+    <value>导入配置</value>
+  </data>
+  <data name="SettingsB145.Text" xml:space="preserve">
+    <value>替换现有选项，并将其余选项归入“其他选项”</value>
+  </data>
+  <data name="SettingsB146.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>恢复原始配置</value>
+  </data>
+  <data name="SettingsB147.Text" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="SettingsB148.Text" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="SettingsB149.Text" xml:space="preserve">
+    <value>版本 1.7.1</value>
+  </data>
+  <data name="SettingsB150.Text" xml:space="preserve">
+    <value>一款稳定、现代的 Windows 媒体播放器</value>
+  </data>
+  <data name="SettingsB151.Text" xml:space="preserve">
+    <value>开发者</value>
+  </data>
+  <data name="SettingsB152.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>发送邮件</value>
+  </data>
+  <data name="SettingsB153.Text" xml:space="preserve">
+    <value>技术信息</value>
+  </data>
+  <data name="SettingsB154.Text" xml:space="preserve">
+    <value>HC Player 实际加载的引擎版本</value>
+  </data>
+  <data name="SettingsB155.Text" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="SettingsB156.Text" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="SettingsB157.Text" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="SettingsB158.Text" xml:space="preserve">
+    <value>渲染</value>
+  </data>
+  <data name="SettingsB159.Text" xml:space="preserve">
+    <value>音频输出</value>
+  </data>
+  <data name="SettingsB160.Text" xml:space="preserve">
+    <value>架构</value>
+  </data>
+  <data name="SettingsB161.Text" xml:space="preserve">
+    <value>构建版本</value>
+  </data>
+  <data name="SettingsAboutStableBuild" xml:space="preserve">
+    <value>稳定版 • 2026 年 11 月</value>
+  </data>
+  <data name="SettingsB162.Text" xml:space="preserve">
+    <value>复制信息</value>
+  </data>
+  <data name="SettingsB163.Text" xml:space="preserve">
+    <value>开源与致谢</value>
+  </data>
+  <data name="SettingsB164.Text" xml:space="preserve">
+    <value>HC Player 是自由软件，界面、播放、解码、字幕与渲染均使用第三方技术和库。</value>
+  </data>
+  <data name="SettingsSupportTitle.Text" xml:space="preserve">
+    <value>支持我们</value>
+  </data>
+  <data name="SettingsSupportDescription.Text" xml:space="preserve">
+    <value>HC Player Stream+ 内置优化引擎，专为流式播放 .torrent 文件与磁力链接中的媒体而设计。</value>
+  </data>
+  <data name="SettingsSupportKofi.ToolTipService.ToolTip" xml:space="preserve">
+    <value>在 Ko-fi 上支持 HC Player</value>
+  </data>
+  <data name="SettingsSupportBuyMeACoffee.ToolTipService.ToolTip" xml:space="preserve">
+    <value>在 Buy Me a Coffee 上支持 HC Player</value>
+  </data>
+  <data name="SettingsSupportStreamPlus.ToolTipService.ToolTip" xml:space="preserve">
+    <value>在 Microsoft Store 查看 HC Player Stream+</value>
+  </data>
+  <data name="SettingsGitHubButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>在 GitHub 上打开 HC Player 仓库</value>
+  </data>
+  <data name="SettingsB165.Text" xml:space="preserve">
+    <value>开源许可证</value>
+  </data>
+  <data name="SettingsB166.Text" xml:space="preserve">
+    <value>开源许可证</value>
+  </data>
+  <data name="SettingsB167.Text" xml:space="preserve">
+    <value>HC Player 是依据 GNU GPL v3 或更高版本发布的自由软件。第三方组件仍受其各自的许可证条款与版权声明约束。</value>
+  </data>
+  <data name="SettingsB168.Text" xml:space="preserve">
+    <value>核心组件</value>
+  </data>
+  <data name="SettingsB169.Text" xml:space="preserve">
+    <value>• HC Player — GPL-3.0-or-later
+• mpv / FFmpeg / libplacebo — GPL/LGPL 多媒体技术栈
+• MediaInfo — BSD-2-Clause
+• Windows App SDK / WinUI — Microsoft 条款</value>
+  </data>
+  <data name="SettingsB170.Text" xml:space="preserve">
+    <value>可选集成</value>
+  </data>
+  <data name="SettingsB171.Text" xml:space="preserve">
+    <value>yt-dlp 与 Deno 可由用户自行导入以启用在线功能，不属于 HC Player 的内置核心。</value>
+  </data>
+  <data name="SettingsDyn_004B1336" xml:space="preserve">
+    <value>在 mpv.conf 中由外部配置的着色器不会被改动。</value>
+  </data>
+  <data name="SettingsDyn_00D045D6" xml:space="preserve">
+    <value> 个选项</value>
+  </data>
+  <data name="SettingsDyn_01DBCBFE" xml:space="preserve">
+    <value>部分导入</value>
+  </data>
+  <data name="SettingsDyn_0264E51D" xml:space="preserve">
+    <value>停用 Anime4K 预设后才能移除该着色器。</value>
+  </data>
+  <data name="SettingsDyn_034E54DC" xml:space="preserve">
+    <value> 个已导入的着色器将从 HC Player 中移除。 </value>
+  </data>
+  <data name="SettingsDyn_03A9DB8C" xml:space="preserve">
+    <value>渲染：gpu-next / D3D11\r\n</value>
+  </data>
+  <data name="SettingsDyn_04A24A58" xml:space="preserve">
+    <value>Deno 已由播放器保存；YouTube 链接现在可由 yt-dlp 解析。</value>
+  </data>
+  <data name="SettingsDyn_04C8FFEC" xml:space="preserve">
+    <value>用于文字描边的 RGB 颜色</value>
+  </data>
+  <data name="SettingsDyn_0559E310" xml:space="preserve">
+    <value>GPU 解码视频所使用的方式</value>
+  </data>
+  <data name="SettingsDyn_06B0573A" xml:space="preserve">
+    <value>着色器重新排序失败</value>
+  </data>
+  <data name="SettingsDyn_07E5EFBA" xml:space="preserve">
+    <value>导入至少一个模式所需的全部着色器。</value>
+  </data>
+  <data name="SettingsDyn_0803235C" xml:space="preserve">
+    <value>网络串流</value>
+  </data>
+  <data name="SettingsDyn_0820E293" xml:space="preserve">
+    <value>要移除全部着色器吗？</value>
+  </data>
+  <data name="SettingsDyn_08677C49" xml:space="preserve">
+    <value>信息字体</value>
+  </data>
+  <data name="SettingsDyn_09CFE645" xml:space="preserve">
+    <value>Deno 无效或已损坏</value>
+  </data>
+  <data name="SettingsDyn_09FC7289" xml:space="preserve">
+    <value>${playback-time:--:--}${?duration: / ${duration}}${!duration: / 时长未知}</value>
+  </data>
+  <data name="SettingsDyn_0ADC6C0F" xml:space="preserve">
+    <value>停用 Anime4K 失败</value>
+  </data>
+  <data name="SettingsDyn_0D51ACD0" xml:space="preserve">
+    <value>打开媒体时自动适配窗口大小，且不超过此尺寸</value>
+  </data>
+  <data name="SettingsDyn_0E03EE33" xml:space="preserve">
+    <value>视频输出</value>
+  </data>
+  <data name="SettingsDyn_0F227921" xml:space="preserve">
+    <value>全屏打开媒体</value>
+  </data>
+  <data name="SettingsDyn_0FAADEB9" xml:space="preserve">
+    <value>构建版本：</value>
+  </data>
+  <data name="SettingsDyn_10352734" xml:space="preserve">
+    <value>导入配置</value>
+  </data>
+  <data name="SettingsDyn_12B35DDC" xml:space="preserve">
+    <value>初始窗口大小</value>
+  </data>
+  <data name="SettingsDyn_12D00F41" xml:space="preserve">
+    <value>已选字体：</value>
+  </data>
+  <data name="SettingsDyn_1301F32C" xml:space="preserve">
+    <value>已移除导入的 JavaScript 运行时</value>
+  </data>
+  <data name="SettingsDyn_13A92A70" xml:space="preserve">
+    <value>配置已恢复</value>
+  </data>
+  <data name="SettingsDyn_1472EFE7" xml:space="preserve">
+    <value>以线性光处理放大；高级选项</value>
+  </data>
+  <data name="SettingsDyn_14920CFD" xml:space="preserve">
+    <value>应用于文字描边的高斯模糊</value>
+  </data>
+  <data name="SettingsDyn_18A98943" xml:space="preserve">
+    <value>已导入着色器</value>
+  </data>
+  <data name="SettingsDyn_19DA4576" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="SettingsDyn_1AC03C25" xml:space="preserve">
+    <value>Anime4K • 导入的 GLSL</value>
+  </data>
+  <data name="SettingsDyn_1E383C25" xml:space="preserve">
+    <value>用于呈现画面的图形引擎</value>
+  </data>
+  <data name="SettingsDyn_253DA643" xml:space="preserve">
+    <value>配置已导入</value>
+  </data>
+  <data name="SettingsDyn_2597C3D5" xml:space="preserve">
+    <value>消息保持可见的时间（毫秒）</value>
+  </data>
+  <data name="SettingsDyn_25F292DC" xml:space="preserve">
+    <value>描边大小</value>
+  </data>
+  <data name="SettingsDyn_27FE6454" xml:space="preserve">
+    <value> • HQ：</value>
+  </data>
+  <data name="SettingsDyn_287C0AA5" xml:space="preserve">
+    <value>已移除导入的配置，并恢复为 HC Player 默认设置。</value>
+  </data>
+  <data name="SettingsDyn_293BE8EA" xml:space="preserve">
+    <value>选择 yt-dlp 可执行文件</value>
+  </data>
+  <data name="SettingsDyn_2A44D03D" xml:space="preserve">
+    <value>导入 GLSL 着色器</value>
+  </data>
+  <data name="SettingsDyn_2B12E173" xml:space="preserve">
+    <value>选项已更新</value>
+  </data>
+  <data name="SettingsDyn_2CA98971" xml:space="preserve">
+    <value>获取其中一个着色器的路径失败。</value>
+  </data>
+  <data name="SettingsDyn_2D055088" xml:space="preserve">
+    <value>自动选择或强制使用有限/完整范围</value>
+  </data>
+  <data name="SettingsDyn_2E97D117" xml:space="preserve">
+    <value>yt-dlp 已导入并就绪</value>
+  </data>
+  <data name="SettingsDyn_2EC8ADAA" xml:space="preserve">
+    <value>描边颜色</value>
+  </data>
+  <data name="SettingsDyn_2FCF246E" xml:space="preserve">
+    <value>读取其中一个所选文件失败。</value>
+  </data>
+  <data name="SettingsDyn_30295346" xml:space="preserve">
+    <value>缺少 </value>
+  </data>
+  <data name="SettingsDyn_30379B4F" xml:space="preserve">
+    <value>Deno 已导入并就绪</value>
+  </data>
+  <data name="SettingsDyn_30781DEA" xml:space="preserve">
+    <value>架构：</value>
+  </data>
+  <data name="SettingsDyn_3087B8D6" xml:space="preserve">
+    <value>着色器已停用</value>
+  </data>
+  <data name="SettingsDyn_333A49DC" xml:space="preserve">
+    <value>着色器已启用</value>
+  </data>
+  <data name="SettingsDyn_340ED66C" xml:space="preserve">
+    <value>Anime4K 已启用</value>
+  </data>
+  <data name="SettingsDyn_3437F222" xml:space="preserve">
+    <value>分析范围</value>
+  </data>
+  <data name="SettingsDyn_35113055" xml:space="preserve">
+    <value>着色器已移除</value>
+  </data>
+  <data name="SettingsDyn_362E3D21" xml:space="preserve">
+    <value>Anime4K • 当前预设已使用</value>
+  </data>
+  <data name="SettingsDyn_36D3F938" xml:space="preserve">
+    <value>GLSL 着色器</value>
+  </data>
+  <data name="SettingsDyn_3719597A" xml:space="preserve">
+    <value>状态文字</value>
+  </data>
+  <data name="SettingsDyn_39F608A6" xml:space="preserve">
+    <value>描边粗细；设为 0 则关闭</value>
+  </data>
+  <data name="SettingsDyn_3EC12C4C" xml:space="preserve">
+    <value>若 PATH 中存在 yt-dlp，播放器将恢复自动调用。</value>
+  </data>
+  <data name="SettingsDyn_4063F38C" xml:space="preserve">
+    <value>选择截图文件夹</value>
+  </data>
+  <data name="SettingsDyn_40C67956" xml:space="preserve">
+    <value>yt-dlp 已就绪</value>
+  </data>
+  <data name="SettingsDyn_418E8801" xml:space="preserve">
+    <value>预设 </value>
+  </data>
+  <data name="SettingsDyn_41D4A489" xml:space="preserve">
+    <value>添加颗粒</value>
+  </data>
+  <data name="SettingsDyn_41E50F73" xml:space="preserve">
+    <value>滤镜处理次数</value>
+  </data>
+  <data name="SettingsDyn_423A16C6" xml:space="preserve">
+    <value>Anime4K 已停用</value>
+  </data>
+  <data name="SettingsDyn_43B47279" xml:space="preserve">
+    <value>抖动位深</value>
+  </data>
+  <data name="SettingsDyn_44223715" xml:space="preserve">
+    <value> 已通过校验并保存。</value>
+  </data>
+  <data name="SettingsDyn_464CCE66" xml:space="preserve">
+    <value>描边模糊</value>
+  </data>
+  <data name="SettingsDyn_46B799F5" xml:space="preserve">
+    <value>用于掩盖残留色带的细微噪点</value>
+  </data>
+  <data name="SettingsDyn_485EC997" xml:space="preserve">
+    <value>设置已保存</value>
+  </data>
+  <data name="SettingsDyn_49795CB8" xml:space="preserve">
+    <value>Windows 上使用的图形 API</value>
+  </data>
+  <data name="SettingsDyn_4AABAFC7" xml:space="preserve">
+    <value>该着色器已从列表和 HC Player 私有文件夹中移除。</value>
+  </data>
+  <data name="SettingsDyn_4D116520" xml:space="preserve">
+    <value>缩放字幕时跟随窗口大小</value>
+  </data>
+  <data name="SettingsDyn_4D8915D0" xml:space="preserve">
+    <value>移除着色器</value>
+  </data>
+  <data name="SettingsDyn_4D89F9BB" xml:space="preserve">
+    <value>  • 预设</value>
+  </data>
+  <data name="SettingsDyn_4E799577" xml:space="preserve">
+    <value>叠加在视频上显示的文字的基础大小</value>
+  </data>
+  <data name="SettingsDyn_4ECC8010" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="SettingsDyn_50FBE1D8" xml:space="preserve">
+    <value>为字幕使用边距</value>
+  </data>
+  <data name="SettingsDyn_5167F0AB" xml:space="preserve">
+    <value>线性光放大</value>
+  </data>
+  <data name="SettingsDyn_51F14B6A" xml:space="preserve">
+    <value>视频输出范围</value>
+  </data>
+  <data name="SettingsDyn_543277EC" xml:space="preserve">
+    <value>未找到 .ttf、.otf 或 .ttc 字体</value>
+  </data>
+  <data name="SettingsDyn_54EA126F" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="SettingsDyn_560C3948" xml:space="preserve">
+    <value>在 Windows PATH 中检测到 yt-dlp</value>
+  </data>
+  <data name="SettingsDyn_578AE890" xml:space="preserve">
+    <value>该着色器已加入视频处理管线。</value>
+  </data>
+  <data name="SettingsDyn_5795F121" xml:space="preserve">
+    <value>在任务栏图标上显示媒体进度</value>
+  </data>
+  <data name="SettingsDyn_5A1CD8E6" xml:space="preserve">
+    <value>字号</value>
+  </data>
+  <data name="SettingsDyn_5A53318F" xml:space="preserve">
+    <value>抖动处理所使用的目标位深</value>
+  </data>
+  <data name="SettingsDyn_5AF06082" xml:space="preserve">
+    <value>浏览器 Cookie</value>
+  </data>
+  <data name="SettingsDyn_5CDD92A7" xml:space="preserve">
+    <value>0 关闭；1 显示交互；2 包含时间；3 包含状态</value>
+  </data>
+  <data name="SettingsDyn_5D1C1939" xml:space="preserve">
+    <value>播放器进度命令显示的模板</value>
+  </data>
+  <data name="SettingsDyn_5FEFD59F" xml:space="preserve">
+    <value>仅在全屏时隐藏光标</value>
+  </data>
+  <data name="SettingsDyn_5FF1990A" xml:space="preserve">
+    <value>屏幕信息</value>
+  </data>
+  <data name="SettingsDyn_604A7680" xml:space="preserve">
+    <value> • 当前：自定义配置</value>
+  </data>
+  <data name="SettingsDyn_62C28BE5" xml:space="preserve">
+    <value> 种 Windows 已安装字体；也可导入字体文件夹</value>
+  </data>
+  <data name="SettingsDyn_637058EB" xml:space="preserve">
+    <value>移除全部着色器失败</value>
+  </data>
+  <data name="SettingsDyn_6654C031" xml:space="preserve">
+    <value>平滑渐变时的最大采样距离</value>
+  </data>
+  <data name="SettingsDyn_66EBB788" xml:space="preserve">
+    <value>自定义 GLSL</value>
+  </data>
+  <data name="SettingsDyn_68971B93" xml:space="preserve">
+    <value>着色器已导入</value>
+  </data>
+  <data name="SettingsDyn_6EFE95BD" xml:space="preserve">
+    <value>yt-dlp 选项</value>
+  </data>
+  <data name="SettingsDyn_6FA8D820" xml:space="preserve">
+    <value>，模式 </value>
+  </data>
+  <data name="SettingsDyn_6FC1E172" xml:space="preserve">
+    <value>用于识别色带的灵敏度</value>
+  </data>
+  <data name="SettingsDyn_737D829A" xml:space="preserve">
+    <value>Sigmoid 放大</value>
+  </data>
+  <data name="SettingsDyn_7479BD4E" xml:space="preserve">
+    <value>Anime4K 不可用</value>
+  </data>
+  <data name="SettingsDyn_75CCF905" xml:space="preserve">
+    <value>任务栏进度</value>
+  </data>
+  <data name="SettingsDyn_75DA8BA1" xml:space="preserve">
+    <value> 个着色器。示例：</value>
+  </data>
+  <data name="SettingsDyn_76698C34" xml:space="preserve">
+    <value>导入失败</value>
+  </data>
+  <data name="SettingsDyn_77359CB8" xml:space="preserve">
+    <value>其他选项</value>
+  </data>
+  <data name="SettingsDyn_796ECA0D" xml:space="preserve">
+    <value>着色器已移除</value>
+  </data>
+  <data name="SettingsDyn_79DD8CDD" xml:space="preserve">
+    <value> 个着色器已复制到 HC Player，手动启用前均保持停用。</value>
+  </data>
+  <data name="SettingsDyn_7BFEB10B" xml:space="preserve">
+    <value>导入 Deno 失败</value>
+  </data>
+  <data name="SettingsDyn_7D5430FB" xml:space="preserve">
+    <value>字幕随窗口缩放</value>
+  </data>
+  <data name="SettingsDyn_7DE26213" xml:space="preserve">
+    <value>导入 yt-dlp 失败</value>
+  </data>
+  <data name="SettingsDyn_80B27B37" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="SettingsDyn_8183E24A" xml:space="preserve">
+    <value>导入着色器失败</value>
+  </data>
+  <data name="SettingsDyn_864562C2" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="SettingsDyn_88053BCB" xml:space="preserve">
+    <value>音频输出：WASAPI\r\n</value>
+  </data>
+  <data name="SettingsDyn_882416E9" xml:space="preserve">
+    <value>移除 Deno 失败</value>
+  </data>
+  <data name="SettingsDyn_896CD211" xml:space="preserve">
+    <value>行为</value>
+  </data>
+  <data name="SettingsDyn_8D9AF778" xml:space="preserve">
+    <value>减少放大滤镜产生的振铃；替代线性模式</value>
+  </data>
+  <data name="SettingsDyn_8DAC46A8" xml:space="preserve">
+    <value>所有由 HC Player 管理的着色器均已从列表、管线与私有文件夹中移除。</value>
+  </data>
+  <data name="SettingsDyn_8FB05898" xml:space="preserve">
+    <value>应用于最终字幕大小的倍数</value>
+  </data>
+  <data name="SettingsDyn_949FF285" xml:space="preserve">
+    <value> • 已禁用</value>
+  </data>
+  <data name="SettingsDyn_94AC9615" xml:space="preserve">
+    <value>无效值</value>
+  </data>
+  <data name="SettingsDyn_968C59C9" xml:space="preserve">
+    <value>选择字体文件夹</value>
+  </data>
+  <data name="SettingsDyn_9AD01E2A" xml:space="preserve">
+    <value>选择 Deno JavaScript 运行时</value>
+  </data>
+  <data name="SettingsDyn_9BC7B7C2" xml:space="preserve">
+    <value>图形上下文</value>
+  </data>
+  <data name="SettingsDyn_9BDD2121" xml:space="preserve">
+    <value>消息显示时长</value>
+  </data>
+  <data name="SettingsDyn_9EC52880" xml:space="preserve">
+    <value>播放引擎拒绝了以下选项的值：</value>
+  </data>
+  <data name="SettingsDyn_A027BAA1" xml:space="preserve">
+    <value>更改着色器失败</value>
+  </data>
+  <data name="SettingsDyn_A03BC0BC" xml:space="preserve">
+    <value>恢复失败</value>
+  </data>
+  <data name="SettingsDyn_A1BF588B" xml:space="preserve">
+    <value>版本 </value>
+  </data>
+  <data name="SettingsDyn_A1FB17C8" xml:space="preserve">
+    <value>选择 yt-dlp.exe，或将其加入 Windows PATH</value>
+  </data>
+  <data name="SettingsDyn_A41A1D9A" xml:space="preserve">
+    <value>JavaScript 运行时已就绪</value>
+  </data>
+  <data name="SettingsDyn_A758B85B" xml:space="preserve">
+    <value>窗口相对上限</value>
+  </data>
+  <data name="SettingsDyn_A76B3870" xml:space="preserve">
+    <value>在 Windows PATH 中检测到 Deno</value>
+  </data>
+  <data name="SettingsDyn_A7B20C04" xml:space="preserve">
+    <value>若 PATH 中存在 Deno，播放器将恢复自动调用。</value>
+  </data>
+  <data name="SettingsDyn_A8C648EE" xml:space="preserve">
+    <value>移除配置文件失败。</value>
+  </data>
+  <data name="SettingsDyn_AB8E716E" xml:space="preserve">
+    <value>检测阈值</value>
+  </data>
+  <data name="SettingsDyn_ABCDD926" xml:space="preserve">
+    <value>建议为 YouTube 安装 Deno</value>
+  </data>
+  <data name="SettingsDyn_AD2394B0" xml:space="preserve">
+    <value>硬件解码</value>
+  </data>
+  <data name="SettingsDyn_ADCF6551" xml:space="preserve">
+    <value>在线视频格式</value>
+  </data>
+  <data name="SettingsDyn_AEF4B439" xml:space="preserve">
+    <value>图形 API 使用的呈现上下文</value>
+  </data>
+  <data name="SettingsDyn_AFF57F7B" xml:space="preserve">
+    <value>光标隐藏延迟</value>
+  </data>
+  <data name="SettingsDyn_B02EE69A" xml:space="preserve">
+    <value>Anime4K 着色器已从管线中移除。其他自定义着色器保持不变。</value>
+  </data>
+  <data name="SettingsDyn_B0368FC0" xml:space="preserve">
+    <value> 个 Anime4K 着色器已检测到 • Fast：</value>
+  </data>
+  <data name="SettingsDyn_B091A909" xml:space="preserve">
+    <value>不完整</value>
+  </data>
+  <data name="SettingsDyn_B2625C44" xml:space="preserve">
+    <value>窗口模式下保持光标可见</value>
+  </data>
+  <data name="SettingsDyn_B3B8067B" xml:space="preserve">
+    <value>始终允许跳转</value>
+  </data>
+  <data name="SettingsDyn_B513C728" xml:space="preserve">
+    <value>屏幕信息级别</value>
+  </data>
+  <data name="SettingsDyn_B8619E60" xml:space="preserve">
+    <value>移除着色器失败</value>
+  </data>
+  <data name="SettingsDyn_BA3E0D27" xml:space="preserve">
+    <value>该可执行文件已保存，播放引擎已更新。</value>
+  </data>
+  <data name="SettingsDyn_BD698101" xml:space="preserve">
+    <value>所选文件中没有可导入的内容。</value>
+  </data>
+  <data name="SettingsDyn_BF54C81A" xml:space="preserve">
+    <value>全部移除</value>
+  </data>
+  <data name="SettingsDyn_BFB841FC" xml:space="preserve">
+    <value>Anime4K • 当前预设未使用</value>
+  </data>
+  <data name="SettingsDyn_C20B6406" xml:space="preserve">
+    <value>缩小校正</value>
+  </data>
+  <data name="SettingsDyn_C363C81B" xml:space="preserve">
+    <value>去色带微调</value>
+  </data>
+  <data name="SettingsDyn_C4C247AA" xml:space="preserve">
+    <value> 个字体文件已导入</value>
+  </data>
+  <data name="SettingsDyn_C57C9C43" xml:space="preserve">
+    <value>，按官方顺序应用。</value>
+  </data>
+  <data name="SettingsDyn_C5A3F18B" xml:space="preserve">
+    <value>附加字幕缩放</value>
+  </data>
+  <data name="SettingsDyn_C5E10831" xml:space="preserve">
+    <value>移除 yt-dlp 失败</value>
+  </data>
+  <data name="SettingsDyn_C622D09C" xml:space="preserve">
+    <value>屏幕信息文字的 RGB 颜色</value>
+  </data>
+  <data name="SettingsDyn_C7D1E462" xml:space="preserve">
+    <value>版本与引擎信息已复制到剪贴板。</value>
+  </data>
+  <data name="SettingsDyn_CA97FD9B" xml:space="preserve">
+    <value>未检测到 Anime4K 着色器。</value>
+  </data>
+  <data name="SettingsDyn_CFAE81C4" xml:space="preserve">
+    <value>界面：WinUI 3 / Windows App SDK 2.4.0\r\n</value>
+  </data>
+  <data name="SettingsDyn_D018B1FC" xml:space="preserve">
+    <value>使用深色模式</value>
+  </data>
+  <data name="SettingsDyn_D22266DB" xml:space="preserve">
+    <value>信息已复制</value>
+  </data>
+  <data name="SettingsDyn_D4583ACA" xml:space="preserve">
+    <value>文字颜色</value>
+  </data>
+  <data name="SettingsDyn_D4BDD7A8" xml:space="preserve">
+    <value>仅在解析链接时读取会话数据。在 Windows 上推荐使用 Firefox</value>
+  </data>
+  <data name="SettingsDyn_D4F8B90C" xml:space="preserve">
+    <value>允许字幕也定位在视频边距区域内</value>
+  </data>
+  <data name="SettingsDyn_D51A89BC" xml:space="preserve">
+    <value>图形 API</value>
+  </data>
+  <data name="SettingsDyn_D59E2499" xml:space="preserve">
+    <value>这 </value>
+  </data>
+  <data name="SettingsDyn_D79258C6" xml:space="preserve">
+    <value>yt-dlp 使用的格式偏好</value>
+  </data>
+  <data name="SettingsDyn_DA742AD0" xml:space="preserve">
+    <value>由当前 Anime4K 预设控制。停用预设后可手动编辑。</value>
+  </data>
+  <data name="SettingsDyn_DAFBC0DC" xml:space="preserve">
+    <value> 已导入，</value>
+  </data>
+  <data name="SettingsDyn_E02AFBE5" xml:space="preserve">
+    <value> — 选择官方 deno.exe；'deno --version' 必须能正常执行</value>
+  </data>
+  <data name="SettingsDyn_E17493DA" xml:space="preserve">
+    <value>yt-dlp 可执行文件</value>
+  </data>
+  <data name="SettingsDyn_E186B590" xml:space="preserve">
+    <value>无操作毫秒数；也可填 no 或 always</value>
+  </data>
+  <data name="SettingsDyn_E1C5A0C2" xml:space="preserve">
+    <value>Deno 可执行文件</value>
+  </data>
+  <data name="SettingsDyn_E68DFFBF" xml:space="preserve">
+    <value>可选：选择 deno.exe 2.3 或更新版本以获得完整支持</value>
+  </data>
+  <data name="SettingsDyn_E6FE82A7" xml:space="preserve">
+    <value>使用 mpv 语法：key=value,flag=（不带 --；多个用逗号分隔）</value>
+  </data>
+  <data name="SettingsDyn_E96B65DF" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="SettingsDyn_E98C5D32" xml:space="preserve">
+    <value>播放器配置</value>
+  </data>
+  <data name="SettingsDyn_EC81F31D" xml:space="preserve">
+    <value>将自动尺寸限制在可用屏幕区域内</value>
+  </data>
+  <data name="SettingsDyn_EF09C416" xml:space="preserve">
+    <value>即使媒体未声明支持，也尝试向前和向后跳转</value>
+  </data>
+  <data name="SettingsDyn_F1078E57" xml:space="preserve">
+    <value>滤镜处理次数；数值越高占用 GPU 越多</value>
+  </data>
+  <data name="SettingsDyn_F1E03BEC" xml:space="preserve">
+    <value>选项已通过校验并应用到播放器。</value>
+  </data>
+  <data name="SettingsDyn_F26D7D00" xml:space="preserve">
+    <value>用于播放消息的 Windows 已安装字体</value>
+  </data>
+  <data name="SettingsDyn_F279018A" xml:space="preserve">
+    <value>新视频开始播放时自动进入全屏</value>
+  </data>
+  <data name="SettingsDyn_F2EC1E10" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <data name="SettingsDyn_F34E8EB2" xml:space="preserve">
+    <value>未找到 yt-dlp</value>
+  </data>
+  <data name="SettingsDyn_F462B590" xml:space="preserve">
+    <value> • 当前：</value>
+  </data>
+  <data name="SettingsDyn_F5E6E20A" xml:space="preserve">
+    <value>使用浅色模式</value>
+  </data>
+  <data name="SettingsDyn_F741CC24" xml:space="preserve">
+    <value> 未导入。</value>
+  </data>
+  <data name="SettingsDyn_F8A65276" xml:space="preserve">
+    <value>调整卷积滤镜以在缩小时保留细节</value>
+  </data>
+  <data name="SettingsDyn_F8C43569" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="SettingsDyn_FBCEAE49" xml:space="preserve">
+    <value>系统默认</value>
+  </data>
+  <data name="SettingsDyn_FBFAD035" xml:space="preserve">
+    <value>启用 Anime4K 失败</value>
+  </data>
+  <data name="SettingsDyn_FCA25591" xml:space="preserve">
+    <value>该着色器已从视频管线中移除。</value>
+  </data>
+  <data name="SettingsDyn_FDC97589" xml:space="preserve">
+    <value>保存失败</value>
+  </data>
+  <data name="SettingsDyn_FFD1C817" xml:space="preserve">
+    <value>已移除导入的可执行文件</value>
+  </data>
+  <data name="SettingsInterfaceSection.Text" xml:space="preserve">
+    <value>界面</value>
+  </data>
+  <data name="SettingsIntro.Text" xml:space="preserve">
+    <value>修改选项后点击“保存”即可应用</value>
+  </data>
+  <data name="SettingsSave.Text" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SettingsTabAbout.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="SettingsTabAdvanced.Text" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="SettingsTabGeneral.Text" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="SettingsTabInterface.Text" xml:space="preserve">
+    <value>界面</value>
+  </data>
+  <data name="SettingsTabMedia.Text" xml:space="preserve">
+    <value>媒体</value>
+  </data>
+  <data name="SettingsTabPlayback.Text" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SettingsDyn_0BF09EB8" xml:space="preserve">
+    <value>界面：WinUI 3 / Windows App SDK 2.4.0</value>
+  </data>
+  <data name="SettingsDyn_4D4F29F0" xml:space="preserve">
+    <value>渲染：gpu-next / D3D11</value>
+  </data>
+  <data name="SettingsDyn_6FFBF667" xml:space="preserve">
+    <value>音频输出：WASAPI</value>
+  </data>
+  <data name="SettingsDyn_7002D946" xml:space="preserve">
+    <value>尚未导入自定义配置。</value>
+  </data>
+  <data name="SettingsDyn_116A3661" xml:space="preserve">
+    <value>读取所选文件失败。</value>
+  </data>
+  <data name="SettingsDyn_9F238E3F" xml:space="preserve">
+    <value>未找到有效选项。</value>
+  </data>
+  <data name="SettingsDyn_6DB8D025" xml:space="preserve">
+    <value>选项已通过校验，但配置保存失败。</value>
+  </data>
+  <data name="SettingsDyn_C40B4E38" xml:space="preserve">
+    <value>选项已导入，但面板中的数值保存失败。</value>
+  </data>
+  <data name="SettingsDyn_9A17981F" xml:space="preserve">
+    <value> 个选项已并入面板；</value>
+  </data>
+  <data name="SettingsDyn_6F6D3BEA" xml:space="preserve">
+    <value> 个额外选项</value>
+  </data>
+  <data name="SettingsDyn_2118896F" xml:space="preserve">
+    <value> 已忽略</value>
+  </data>
+  <data name="SettingsDyn_410739F2" xml:space="preserve">
+    <value>播放引擎更新着色器列表失败。</value>
+  </data>
+  <data name="SettingsDyn_D3C7F652" xml:space="preserve">
+    <value>未找到着色器文件：</value>
+  </data>
+  <data name="SettingsDyn_C1CBB94C" xml:space="preserve">
+    <value>播放引擎拒绝了该着色器：</value>
+  </data>
+  <data name="SettingsDyn_26636E1B" xml:space="preserve">
+    <value>Anime4K 预设或模式无效。</value>
+  </data>
+  <data name="SettingsDyn_D60D8BFC" xml:space="preserve">
+    <value>该模式当前不可启用，因为 </value>
+  </data>
+  <data name="SettingsDyn_0E1100A7" xml:space="preserve">
+    <value> 个着色器缺失。首个缺失文件：</value>
+  </data>
+  <data name="SettingsDyn_DBDD8A4A" xml:space="preserve">
+    <value>所需的着色器已不存在。</value>
+  </data>
+  <data name="SettingsDyn_485A681E" xml:space="preserve">
+    <value>保存所选 Anime4K 模式失败。</value>
+  </data>
+  <data name="SettingsDyn_E7AF9262" xml:space="preserve">
+    <value>保存 Anime4K 状态失败。</value>
+  </data>
+  <data name="SettingsDyn_E7C72C43" xml:space="preserve">
+    <value>选择有效的 GLSL 着色器文件（.glsl）。</value>
+  </data>
+  <data name="SettingsDyn_9BF6F438" xml:space="preserve">
+    <value>创建 HC Player 私有着色器文件夹失败。</value>
+  </data>
+  <data name="SettingsDyn_C8755582" xml:space="preserve">
+    <value>复制着色器到 HC Player 私有文件夹失败。</value>
+  </data>
+  <data name="SettingsDyn_9D7190D6" xml:space="preserve">
+    <value>着色器已更新，但配置保存失败。</value>
+  </data>
+  <data name="SettingsDyn_DE82901D" xml:space="preserve">
+    <value>着色器已复制，但配置保存失败。</value>
+  </data>
+  <data name="SettingsDyn_D1CCA4DB" xml:space="preserve">
+    <value>该着色器在列表中已不存在。</value>
+  </data>
+  <data name="SettingsDyn_632E9B32" xml:space="preserve">
+    <value>保存着色器状态失败。</value>
+  </data>
+  <data name="SettingsDyn_63D0B8EB" xml:space="preserve">
+    <value>保存新的着色器顺序失败。</value>
+  </data>
+  <data name="SettingsDyn_FB49C851" xml:space="preserve">
+    <value>播放引擎移除当前着色器失败。</value>
+  </data>
+  <data name="SettingsDyn_4983FFCA" xml:space="preserve">
+    <value>保存“移除着色器”操作失败。</value>
+  </data>
+  <data name="SettingsDyn_9BF97507" xml:space="preserve">
+    <value>着色器已从列表移除，但文件删除失败。</value>
+  </data>
+  <data name="SettingsDyn_8A2D4437" xml:space="preserve">
+    <value>播放引擎移除全部已管理着色器失败。</value>
+  </data>
+  <data name="SettingsDyn_3EB477E5" xml:space="preserve">
+    <value>保存清空后的着色器列表失败。</value>
+  </data>
+  <data name="SettingsDyn_EC063E97" xml:space="preserve">
+    <value>列表与管线已清空，但 </value>
+  </data>
+  <data name="SettingsDyn_EECA63A0" xml:space="preserve">
+    <value> 个私有文件从磁盘删除失败。</value>
+  </data>
+  <data name="SettingsDyn_0E7E8F51" xml:space="preserve">
+    <value>选择适用于 Windows 的有效 yt-dlp 可执行文件。</value>
+  </data>
+  <data name="SettingsDyn_44D1686B" xml:space="preserve">
+    <value>创建私有 yt-dlp 文件夹失败。</value>
+  </data>
+  <data name="SettingsDyn_F3BCB01F" xml:space="preserve">
+    <value>复制所选可执行文件失败。</value>
+  </data>
+  <data name="SettingsDyn_CD281F18" xml:space="preserve">
+    <value>yt-dlp 已导入，但播放引擎重启失败。</value>
+  </data>
+  <data name="SettingsDyn_55D4F804" xml:space="preserve">
+    <value>移除导入的可执行文件失败。</value>
+  </data>
+  <data name="SettingsDyn_423FC582" xml:space="preserve">
+    <value>可执行文件已移除，但播放引擎重启失败。</value>
+  </data>
+  <data name="SettingsDyn_C157AC69" xml:space="preserve">
+    <value>选择适用于 Windows 的有效 Deno 可执行文件。</value>
+  </data>
+  <data name="SettingsDyn_4AFCAC84" xml:space="preserve">
+    <value>所选文件不是可用的 Deno 运行时。使用官方 deno.exe，并确认 'deno --version' 能正常执行。</value>
+  </data>
+  <data name="SettingsDyn_DDC88F94" xml:space="preserve">
+    <value>创建私有 JavaScript 运行时文件夹失败。</value>
+  </data>
+  <data name="SettingsDyn_856986AA" xml:space="preserve">
+    <value>复制 Deno 可执行文件失败。</value>
+  </data>
+  <data name="SettingsDyn_3BE8EED0" xml:space="preserve">
+    <value>Deno 已导入，但播放引擎重启失败。</value>
+  </data>
+  <data name="SettingsDyn_742CB6DF" xml:space="preserve">
+    <value>移除导入的 JavaScript 运行时失败。</value>
+  </data>
+  <data name="SettingsDyn_0FA27D2E" xml:space="preserve">
+    <value>Deno 已移除，但播放引擎重启失败。</value>
+  </data>
+  <data name="SettingsToggleOn" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="SettingsToggleOff" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="SettingsDitherDepthAuto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="MediaInfoHeaderTitle.Text" xml:space="preserve">
+    <value>媒体信息</value>
+  </data>
+  <data name="MediaInfoHeaderSubtitle.Text" xml:space="preserve">
+    <value>由 MediaInfo 提供的技术信息</value>
+  </data>
+  <data name="MediaInfoCopyAllButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>复制全部信息</value>
+  </data>
+  <data name="MediaInfoCopyAllText.Text" xml:space="preserve">
+    <value>全部复制</value>
+  </data>
+  <data name="MediaInfoCloseButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="MediaInfoLoadingText.Text" xml:space="preserve">
+    <value>正在分析媒体…</value>
+  </data>
+  <data name="MediaInfoSectionGeneral" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="MediaInfoSectionVideo" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="MediaInfoSectionAudio" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="MediaInfoSectionSubtitles" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="MediaInfoSectionImage" xml:space="preserve">
+    <value>图像</value>
+  </data>
+  <data name="MediaInfoSectionMenu" xml:space="preserve">
+    <value>菜单</value>
+  </data>
+  <data name="MediaInfoSectionOther" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="MediaInfoErrorUnavailableSource" xml:space="preserve">
+    <value>此来源没有可用的媒体信息。</value>
+  </data>
+  <data name="MediaInfoErrorNoMediaOpen" xml:space="preserve">
+    <value>当前没有打开任何媒体。</value>
+  </data>
+  <data name="MediaInfoErrorNoFileForAnalysis" xml:space="preserve">
+    <value>没有可供分析的媒体文件。</value>
+  </data>
+  <data name="MediaInfoErrorLocalFilesOnly" xml:space="preserve">
+    <value>详细的 MediaInfo 信息仅对本地文件可用。</value>
+  </data>
+  <data name="MediaInfoErrorOpticalDisc" xml:space="preserve">
+    <value>以光盘方式打开的 DVD 与蓝光不提供详细的 MediaInfo 信息。</value>
+  </data>
+  <data name="MediaInfoErrorNoFileProvided" xml:space="preserve">
+    <value>未提供媒体文件。</value>
+  </data>
+  <data name="MediaInfoErrorDllUnavailable" xml:space="preserve">
+    <value>MediaInfo.dll 加载失败或版本不兼容。</value>
+  </data>
+  <data name="MediaInfoErrorAnalysisContext" xml:space="preserve">
+    <value>MediaInfo 创建分析上下文失败。</value>
+  </data>
+  <data name="MediaInfoErrorOpenSource" xml:space="preserve">
+    <value>MediaInfo 打开此媒体来源失败。</value>
+  </data>
+  <data name="MediaInfoErrorEmptyReport" xml:space="preserve">
+    <value>MediaInfo 返回了空报告。</value>
+  </data>
+  <data name="MediaInfoField_4AC64F53" xml:space="preserve">
+    <value>完整名称</value>
+  </data>
+  <data name="MediaInfoField_E4A273E4" xml:space="preserve">
+    <value>文件夹名称</value>
+  </data>
+  <data name="MediaInfoField_2330B626" xml:space="preserve">
+    <value>格式</value>
+  </data>
+  <data name="MediaInfoField_337FD644" xml:space="preserve">
+    <value>格式版本</value>
+  </data>
+  <data name="MediaInfoField_15C0B7F5" xml:space="preserve">
+    <value>格式配置</value>
+  </data>
+  <data name="MediaInfoField_4987E290" xml:space="preserve">
+    <value>格式级别</value>
+  </data>
+  <data name="MediaInfoField_B91079A3" xml:space="preserve">
+    <value>格式设置</value>
+  </data>
+  <data name="MediaInfoField_4B6557BE" xml:space="preserve">
+    <value>商业名称</value>
+  </data>
+  <data name="MediaInfoField_E5E301B6" xml:space="preserve">
+    <value>编码 ID</value>
+  </data>
+  <data name="MediaInfoField_EC955E62" xml:space="preserve">
+    <value>编码 ID/提示</value>
+  </data>
+  <data name="MediaInfoField_0C476EAE" xml:space="preserve">
+    <value>文件大小</value>
+  </data>
+  <data name="MediaInfoField_E19416F3" xml:space="preserve">
+    <value>时长</value>
+  </data>
+  <data name="MediaInfoField_AC130584" xml:space="preserve">
+    <value>总码率模式</value>
+  </data>
+  <data name="MediaInfoField_6082B0AF" xml:space="preserve">
+    <value>总码率</value>
+  </data>
+  <data name="MediaInfoField_A7215711" xml:space="preserve">
+    <value>帧率模式</value>
+  </data>
+  <data name="MediaInfoField_B2C15DF2" xml:space="preserve">
+    <value>帧率</value>
+  </data>
+  <data name="MediaInfoField_B1B0C403" xml:space="preserve">
+    <value>帧数</value>
+  </data>
+  <data name="MediaInfoField_A495B323" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="MediaInfoField_55724BAA" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="MediaInfoField_F4D887F6" xml:space="preserve">
+    <value>显示宽高比</value>
+  </data>
+  <data name="MediaInfoField_90518254" xml:space="preserve">
+    <value>像素宽高比</value>
+  </data>
+  <data name="MediaInfoField_DA6C0BB3" xml:space="preserve">
+    <value>码率模式</value>
+  </data>
+  <data name="MediaInfoField_F1410DC0" xml:space="preserve">
+    <value>码率</value>
+  </data>
+  <data name="MediaInfoField_85978FB0" xml:space="preserve">
+    <value>最大码率</value>
+  </data>
+  <data name="MediaInfoField_8921D078" xml:space="preserve">
+    <value>HDR 格式</value>
+  </data>
+  <data name="MediaInfoField_4F4BFCA4" xml:space="preserve">
+    <value>色彩空间</value>
+  </data>
+  <data name="MediaInfoField_4A35C998" xml:space="preserve">
+    <value>色度抽样</value>
+  </data>
+  <data name="MediaInfoField_FDCCF7FF" xml:space="preserve">
+    <value>位深</value>
+  </data>
+  <data name="MediaInfoField_1C984FCA" xml:space="preserve">
+    <value>扫描类型</value>
+  </data>
+  <data name="MediaInfoField_4C00A30F" xml:space="preserve">
+    <value>色彩范围</value>
+  </data>
+  <data name="MediaInfoField_8A3F5942" xml:space="preserve">
+    <value>色彩原色</value>
+  </data>
+  <data name="MediaInfoField_CC18EEB0" xml:space="preserve">
+    <value>传输特性</value>
+  </data>
+  <data name="MediaInfoField_45724590" xml:space="preserve">
+    <value>矩阵系数</value>
+  </data>
+  <data name="MediaInfoField_5AD9FC9C" xml:space="preserve">
+    <value>母版显示器原色</value>
+  </data>
+  <data name="MediaInfoField_8797E3A9" xml:space="preserve">
+    <value>母版显示器亮度</value>
+  </data>
+  <data name="MediaInfoField_4421C664" xml:space="preserve">
+    <value>最大内容亮度（MaxCLL）</value>
+  </data>
+  <data name="MediaInfoField_1FC00A5E" xml:space="preserve">
+    <value>最大帧平均亮度（MaxFALL）</value>
+  </data>
+  <data name="MediaInfoField_74055737" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="MediaInfoField_93A29D95" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="MediaInfoField_D27CB70E" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="MediaInfoField_18F2DDBC" xml:space="preserve">
+    <value>强制</value>
+  </data>
+  <data name="MediaInfoField_A57AA2B5" xml:space="preserve">
+    <value>声道数</value>
+  </data>
+  <data name="MediaInfoField_A8B90D74" xml:space="preserve">
+    <value>声道布局</value>
+  </data>
+  <data name="MediaInfoField_6B8C79DC" xml:space="preserve">
+    <value>采样率</value>
+  </data>
+  <data name="MediaInfoField_8C9A2458" xml:space="preserve">
+    <value>压缩模式</value>
+  </data>
+  <data name="MediaInfoField_08114DA4" xml:space="preserve">
+    <value>流大小</value>
+  </data>
+  <data name="MediaInfoField_061ECD30" xml:space="preserve">
+    <value>延迟</value>
+  </data>
+  <data name="MediaInfoField_408DCD3D" xml:space="preserve">
+    <value>延迟来源</value>
+  </data>
+  <data name="MediaInfoField_818C1D6A" xml:space="preserve">
+    <value>写入库</value>
+  </data>
+  <data name="MediaInfoField_273BBCDF" xml:space="preserve">
+    <value>写入软件</value>
+  </data>
+  <data name="MediaInfoField_4C9E7A0B" xml:space="preserve">
+    <value>编码设置</value>
+  </data>
+  <data name="MediaInfoField_ED9B1EB3" xml:space="preserve">
+    <value>编码日期</value>
+  </data>
+  <data name="MediaInfoField_FAE8188D" xml:space="preserve">
+    <value>标记日期</value>
+  </data>
+  <data name="MediaInfoField_09E2625E" xml:space="preserve">
+    <value>源时长</value>
+  </data>
+  <data name="MediaInfoField_BD461956" xml:space="preserve">
+    <value>源帧数</value>
+  </data>
+  <data name="MediaInfoField_47F9B143" xml:space="preserve">
+    <value>原始帧率</value>
+  </data>
+  <data name="MediaInfoField_9AF70109" xml:space="preserve">
+    <value>旋转</value>
+  </data>
+  <data name="MediaInfoField_970B1385" xml:space="preserve">
+    <value>存在色彩描述</value>
+  </data>
+  <data name="MediaInfoField_B159473B" xml:space="preserve">
+    <value>菜单 ID</value>
+  </data>
+  <data name="MediaInfoField_22F45052" xml:space="preserve">
+    <value>元素数量</value>
+  </data>
+  <data name="MediaInfoField_A0A277D2" xml:space="preserve">
+    <value>格式信息</value>
+  </data>
+  <data name="MediaInfoField_3046F1DA" xml:space="preserve">
+    <value>专辑</value>
+  </data>
+  <data name="MediaInfoField_712EABAC" xml:space="preserve">
+    <value>专辑表演者</value>
+  </data>
+  <data name="MediaInfoField_35973C4B" xml:space="preserve">
+    <value>分部序号</value>
+  </data>
+  <data name="MediaInfoField_CC6A9728" xml:space="preserve">
+    <value>分部总数</value>
+  </data>
+  <data name="MediaInfoField_0E3835A3" xml:space="preserve">
+    <value>曲目序号</value>
+  </data>
+  <data name="MediaInfoField_BF916F70" xml:space="preserve">
+    <value>曲目总数</value>
+  </data>
+  <data name="MediaInfoField_D1CE09DB" xml:space="preserve">
+    <value>表演者</value>
+  </data>
+  <data name="MediaInfoField_F9D13DCF" xml:space="preserve">
+    <value>作曲</value>
+  </data>
+  <data name="MediaInfoField_FA09E925" xml:space="preserve">
+    <value>制作</value>
+  </data>
+  <data name="MediaInfoField_BFAA9205" xml:space="preserve">
+    <value>录制日期</value>
+  </data>
+  <data name="MediaInfoField_6E8B8D7E" xml:space="preserve">
+    <value>ISRC</value>
+  </data>
+  <data name="MediaInfoField_9B3BEDF8" xml:space="preserve">
+    <value>版权</value>
+  </data>
+  <data name="MediaInfoField_41C86A48" xml:space="preserve">
+    <value>封面</value>
+  </data>
+  <data name="MediaInfoField_26FCBE60" xml:space="preserve">
+    <value>封面类型</value>
+  </data>
+  <data name="MediaInfoField_94359714" xml:space="preserve">
+    <value>封面 MIME</value>
+  </data>
+  <data name="MediaInfoField_8305C6C3" xml:space="preserve">
+    <value>歌词</value>
+  </data>
+  <data name="MediaInfoField_2937166B" xml:space="preserve">
+    <value>内容分级</value>
+  </data>
+  <data name="MediaInfoField_DEF47546" xml:space="preserve">
+    <value>流派</value>
+  </data>
+  <data name="MediaInfoField_EECF032C" xml:space="preserve">
+    <value>内容类型</value>
+  </data>
+  <data name="MediaInfoField_3B5FD93B" xml:space="preserve">
+    <value>UPC</value>
+  </data>
+  <data name="MediaInfoField_C90FF497" xml:space="preserve">
+    <value>附件</value>
+  </data>
+  <data name="MediaInfoField_34A749A2" xml:space="preserve">
+    <value>编码 ID/信息</value>
+  </data>
+  <data name="MediaInfoField_C382C04E" xml:space="preserve">
+    <value>编码配置盒</value>
+  </data>
+  <data name="MediaInfoField_72D6E988" xml:space="preserve">
+    <value>位/(像素*帧)</value>
+  </data>
+  <data name="MediaInfoField_BBD96A1A" xml:space="preserve">
+    <value>备选组</value>
+  </data>
+  <data name="MediaInfoField_33D02AA0" xml:space="preserve">
+    <value>对白归一化</value>
+  </data>
+  <data name="MediaInfoField_4715EE5F" xml:space="preserve">
+    <value>回放增益</value>
+  </data>
+  <data name="MediaInfoField_C8C5A9A8" xml:space="preserve">
+    <value>回放增益峰值</value>
+  </data>
+  <data name="MediaInfoField_6716AF29" xml:space="preserve">
+    <value>未编码内容的 MD5</value>
+  </data>
+  <data name="MediaInfoField_EFF1FE1D" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="MediaInfoField_6C4D1020" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="MediaInfoField_5C8813DD" xml:space="preserve">
+    <value>写入库</value>
+  </data>
+  <data name="MediaInfoField_39EEA888" xml:space="preserve">
+    <value>服务类型</value>
+  </data>
+  <data name="MediaInfoField_920A8127" xml:space="preserve">
+    <value>复杂度指数</value>
+  </data>
+  <data name="MediaInfoField_7DCD4A0C" xml:space="preserve">
+    <value>动态对象数量</value>
+  </data>
+  <data name="MediaInfoField_09931CCE" xml:space="preserve">
+    <value>声床声道数</value>
+  </data>
+  <data name="MediaInfoField_955A3FD5" xml:space="preserve">
+    <value>声床声道配置</value>
+  </data>
+  <data name="MediaInfoField_7B996143" xml:space="preserve">
+    <value>dmixmod</value>
+  </data>
+  <data name="ContextMenuB001.Text" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="ContextMenuB002.Text" xml:space="preserve">
+    <value>文件…</value>
+  </data>
+  <data name="ContextMenuB003.Text" xml:space="preserve">
+    <value>文件夹…</value>
+  </data>
+  <data name="ContextMenuB004.Text" xml:space="preserve">
+    <value>已复制的 URL 或路径</value>
+  </data>
+  <data name="ContextMenuB005.Text" xml:space="preserve">
+    <value>DVD ISO…</value>
+  </data>
+  <data name="ContextMenuB006.Text" xml:space="preserve">
+    <value>蓝光 ISO…</value>
+  </data>
+  <data name="ContextMenuB007.Text" xml:space="preserve">
+    <value>最近播放</value>
+  </data>
+  <data name="ContextMenuB008.Text" xml:space="preserve">
+    <value>播放/暂停</value>
+  </data>
+  <data name="ContextMenuB008.KeyboardAcceleratorTextOverride" xml:space="preserve">
+    <value>空格</value>
+  </data>
+  <data name="ContextMenuB009.Text" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="ContextMenuB010.Text" xml:space="preserve">
+    <value>跳转</value>
+  </data>
+  <data name="ContextMenuB011.Text" xml:space="preserve">
+    <value>下一个文件</value>
+  </data>
+  <data name="ContextMenuB012.Text" xml:space="preserve">
+    <value>上一个文件</value>
+  </data>
+  <data name="ContextMenuB013.Text" xml:space="preserve">
+    <value>下一章</value>
+  </data>
+  <data name="ContextMenuB014.Text" xml:space="preserve">
+    <value>上一章</value>
+  </data>
+  <data name="ContextMenuB015.Text" xml:space="preserve">
+    <value>下一帧</value>
+  </data>
+  <data name="ContextMenuB016.Text" xml:space="preserve">
+    <value>上一帧</value>
+  </data>
+  <data name="ContextMenuB017.Text" xml:space="preserve">
+    <value>快进 5 秒</value>
+  </data>
+  <data name="ContextMenuB018.Text" xml:space="preserve">
+    <value>后退 5 秒</value>
+  </data>
+  <data name="ContextMenuB019.Text" xml:space="preserve">
+    <value>快进 30 秒</value>
+  </data>
+  <data name="ContextMenuB020.Text" xml:space="preserve">
+    <value>后退 30 秒</value>
+  </data>
+  <data name="ContextMenuB021.Text" xml:space="preserve">
+    <value>快进 5 分钟</value>
+  </data>
+  <data name="ContextMenuB022.Text" xml:space="preserve">
+    <value>后退 5 分钟</value>
+  </data>
+  <data name="ContextMenuB023.Text" xml:space="preserve">
+    <value>章节</value>
+  </data>
+  <data name="ContextMenuB024.Text" xml:space="preserve">
+    <value>下一个</value>
+  </data>
+  <data name="ContextMenuB025.Text" xml:space="preserve">
+    <value>上一个</value>
+  </data>
+  <data name="ContextMenuB026.Text" xml:space="preserve">
+    <value>轨道</value>
+  </data>
+  <data name="ContextMenuB027.Text" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="ContextMenuB028.Text" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="ContextMenuB029.Text" xml:space="preserve">
+    <value>主字幕</value>
+  </data>
+  <data name="ContextMenuB030.Text" xml:space="preserve">
+    <value>次字幕</value>
+  </data>
+  <data name="ContextMenuB031.Text" xml:space="preserve">
+    <value>下一个视频轨</value>
+  </data>
+  <data name="ContextMenuB032.Text" xml:space="preserve">
+    <value>下一个音轨</value>
+  </data>
+  <data name="ContextMenuB033.Text" xml:space="preserve">
+    <value>下一个字幕轨</value>
+  </data>
+  <data name="ContextMenuB034.Text" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="ContextMenuB035.Text" xml:space="preserve">
+    <value>播放列表</value>
+  </data>
+  <data name="ContextMenuB036.Text" xml:space="preserve">
+    <value>下一个文件</value>
+  </data>
+  <data name="ContextMenuB037.Text" xml:space="preserve">
+    <value>上一个文件</value>
+  </data>
+  <data name="ContextMenuB038.Text" xml:space="preserve">
+    <value>打乱顺序</value>
+  </data>
+  <data name="ContextMenuB039.Text" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="ContextMenuB040.Text" xml:space="preserve">
+    <value>下一个视频轨</value>
+  </data>
+  <data name="ContextMenuB041.Text" xml:space="preserve">
+    <value>降低对比度</value>
+  </data>
+  <data name="ContextMenuB042.Text" xml:space="preserve">
+    <value>提高对比度</value>
+  </data>
+  <data name="ContextMenuB043.Text" xml:space="preserve">
+    <value>降低亮度</value>
+  </data>
+  <data name="ContextMenuB044.Text" xml:space="preserve">
+    <value>提高亮度</value>
+  </data>
+  <data name="ContextMenuB045.Text" xml:space="preserve">
+    <value>降低伽马</value>
+  </data>
+  <data name="ContextMenuB046.Text" xml:space="preserve">
+    <value>提高伽马</value>
+  </data>
+  <data name="ContextMenuB047.Text" xml:space="preserve">
+    <value>降低饱和度</value>
+  </data>
+  <data name="ContextMenuB048.Text" xml:space="preserve">
+    <value>提高饱和度</value>
+  </data>
+  <data name="ContextMenuB049.Text" xml:space="preserve">
+    <value>截取画面</value>
+  </data>
+  <data name="ContextMenuB050.Text" xml:space="preserve">
+    <value>截取画面（不含字幕）</value>
+  </data>
+  <data name="ContextMenuB051.Text" xml:space="preserve">
+    <value>宽高比</value>
+  </data>
+  <data name="ContextMenuB052.Text" xml:space="preserve">
+    <value>原始</value>
+  </data>
+  <data name="ContextMenuB053.Text" xml:space="preserve">
+    <value>16:9</value>
+  </data>
+  <data name="ContextMenuB054.Text" xml:space="preserve">
+    <value>4:3</value>
+  </data>
+  <data name="ContextMenuB055.Text" xml:space="preserve">
+    <value>2.35:1</value>
+  </data>
+  <data name="ContextMenuB056.Text" xml:space="preserve">
+    <value>旋转画面</value>
+  </data>
+  <data name="ContextMenuB057.Text" xml:space="preserve">
+    <value>切换去色带</value>
+  </data>
+  <data name="ContextMenuB058.Text" xml:space="preserve">
+    <value>切换反交错</value>
+  </data>
+  <data name="ContextMenuB060.Text" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="ContextMenuB061.Text" xml:space="preserve">
+    <value>音轨</value>
+  </data>
+  <data name="ContextMenuB062.Text" xml:space="preserve">
+    <value>下一个音轨</value>
+  </data>
+  <data name="ContextMenuB063.Text" xml:space="preserve">
+    <value>延迟 +0.1 秒</value>
+  </data>
+  <data name="ContextMenuB064.Text" xml:space="preserve">
+    <value>延迟 −0.1 秒</value>
+  </data>
+  <data name="ContextMenuB065.Text" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="ContextMenuB066.Text" xml:space="preserve">
+    <value>主字幕</value>
+  </data>
+  <data name="ContextMenuB067.Text" xml:space="preserve">
+    <value>次字幕</value>
+  </data>
+  <data name="ContextMenuB068.Text" xml:space="preserve">
+    <value>下一个字幕</value>
+  </data>
+  <data name="ContextMenuB069.Text" xml:space="preserve">
+    <value>显示/隐藏</value>
+  </data>
+  <data name="ContextMenuB070.Text" xml:space="preserve">
+    <value>延迟 −0.1 秒</value>
+  </data>
+  <data name="ContextMenuB071.Text" xml:space="preserve">
+    <value>延迟 +0.1 秒</value>
+  </data>
+  <data name="ContextMenuB072.Text" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="ContextMenuB073.Text" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="ContextMenuB074.Text" xml:space="preserve">
+    <value>次字幕</value>
+  </data>
+  <data name="ContextMenuB075.Text" xml:space="preserve">
+    <value>下一个</value>
+  </data>
+  <data name="ContextMenuB076.Text" xml:space="preserve">
+    <value>显示/隐藏</value>
+  </data>
+  <data name="ContextMenuB077.Text" xml:space="preserve">
+    <value>延迟 −0.1 秒</value>
+  </data>
+  <data name="ContextMenuB078.Text" xml:space="preserve">
+    <value>延迟 +0.1 秒</value>
+  </data>
+  <data name="ContextMenuB079.Text" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="ContextMenuB080.Text" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="ContextMenuB081.Text" xml:space="preserve">
+    <value>缩小字号</value>
+  </data>
+  <data name="ContextMenuB082.Text" xml:space="preserve">
+    <value>放大字号</value>
+  </data>
+  <data name="ContextMenuB083.Text" xml:space="preserve">
+    <value>切换 ASS 样式</value>
+  </data>
+  <data name="ContextMenuB084.Text" xml:space="preserve">
+    <value>切换颜色</value>
+  </data>
+  <data name="ContextMenuB085.Text" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="ContextMenuB086.Text" xml:space="preserve">
+    <value>平移缩放</value>
+  </data>
+  <data name="ContextMenuB087.Text" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="ContextMenuB088.Text" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="ContextMenuB089.Text" xml:space="preserve">
+    <value>左移</value>
+  </data>
+  <data name="ContextMenuB090.Text" xml:space="preserve">
+    <value>右移</value>
+  </data>
+  <data name="ContextMenuB091.Text" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="ContextMenuB092.Text" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="ContextMenuB093.Text" xml:space="preserve">
+    <value>降低高度</value>
+  </data>
+  <data name="ContextMenuB094.Text" xml:space="preserve">
+    <value>提高高度</value>
+  </data>
+  <data name="ContextMenuB095.Text" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="ContextMenuB096.Text" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="ContextMenuB097.Text" xml:space="preserve">
+    <value>减慢 10%</value>
+  </data>
+  <data name="ContextMenuB098.Text" xml:space="preserve">
+    <value>加快 10%</value>
+  </data>
+  <data name="ContextMenuB099.Text" xml:space="preserve">
+    <value>0.5×</value>
+  </data>
+  <data name="ContextMenuB100.Text" xml:space="preserve">
+    <value>0.75×</value>
+  </data>
+  <data name="ContextMenuB101.Text" xml:space="preserve">
+    <value>正常 — 1×</value>
+  </data>
+  <data name="ContextMenuB102.Text" xml:space="preserve">
+    <value>1.25×</value>
+  </data>
+  <data name="ContextMenuB103.Text" xml:space="preserve">
+    <value>1.5×</value>
+  </data>
+  <data name="ContextMenuB104.Text" xml:space="preserve">
+    <value>2×</value>
+  </data>
+  <data name="ContextMenuB105.Text" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="ContextMenuB106.Text" xml:space="preserve">
+    <value>增大</value>
+  </data>
+  <data name="ContextMenuB107.Text" xml:space="preserve">
+    <value>减小</value>
+  </data>
+  <data name="ContextMenuB108.Text" xml:space="preserve">
+    <value>静音</value>
+  </data>
+  <data name="ContextMenuB109.Text" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="ContextMenuB110.Text" xml:space="preserve">
+    <value>切换时间 OSD</value>
+  </data>
+  <data name="ContextMenuB111.Text" xml:space="preserve">
+    <value>显示进度</value>
+  </data>
+  <data name="ContextMenuB112.Text" xml:space="preserve">
+    <value>显示当前帧</value>
+  </data>
+  <data name="ContextMenuB113.Text" xml:space="preserve">
+    <value>媒体信息</value>
+  </data>
+  <data name="ContextMenuB114.Text" xml:space="preserve">
+    <value>播放统计</value>
+  </data>
+  <data name="ContextMenuB115.Text" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="ContextMenuB116.Text" xml:space="preserve">
+    <value>全屏</value>
+  </data>
+  <data name="ContextMenuB117.Text" xml:space="preserve">
+    <value>无边框</value>
+  </data>
+  <data name="ContextMenuB118.Text" xml:space="preserve">
+    <value>始终置顶</value>
+  </data>
+  <data name="ContextMenuB119.Text" xml:space="preserve">
+    <value>截取内容画面</value>
+  </data>
+  <data name="ContextMenuB120.Text" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="ContextMenuB121.Text" xml:space="preserve">
+    <value>播放控制台</value>
+  </data>
+  <data name="ContextMenuB122.Text" xml:space="preserve">
+    <value>设置/清除 A–B 循环</value>
+  </data>
+  <data name="ContextMenuB123.Text" xml:space="preserve">
+    <value>切换文件循环</value>
+  </data>
+  <data name="ContextMenuB124.Text" xml:space="preserve">
+    <value>切换硬件解码</value>
+  </data>
+  <data name="ContextMenuB125.Text" xml:space="preserve">
+    <value>切换 HDR 峰值</value>
+  </data>
+  <data name="ContextMenuB126.Text" xml:space="preserve">
+    <value>切换缩小算法</value>
+  </data>
+  <data name="ContextMenuB127.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="ContextMenuB128.Text" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="ContextMenuDynDeactivateProfile" xml:space="preserve">
+    <value>停用预设</value>
+  </data>
+  <data name="ContextMenuDynClearHistory" xml:space="preserve">
+    <value>清除历史</value>
+  </data>
+  <data name="ContextMenuDynAudioBase" xml:space="preserve">
+    <value>音频 </value>
+  </data>
+  <data name="ContextMenuDynVideoBase" xml:space="preserve">
+    <value>视频 </value>
+  </data>
+  <data name="ContextMenuDynSubtitleBase" xml:space="preserve">
+    <value>字幕 </value>
+  </data>
+  <data name="ContextMenuDynForcedSuffix" xml:space="preserve">
+    <value>  ·  强制</value>
+  </data>
+  <data name="ContextMenuDynExternalSuffix" xml:space="preserve">
+    <value>  ·  外部</value>
+  </data>
+  <data name="ContextMenuDynDefaultSuffix" xml:space="preserve">
+    <value>  ·  默认</value>
+  </data>
+  <data name="ContextMenuDynNoAudio" xml:space="preserve">
+    <value>无音频</value>
+  </data>
+  <data name="ContextMenuDynDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="ContextMenuDynNext" xml:space="preserve">
+    <value>下一个</value>
+  </data>
+  <data name="ContextMenuDynPrevious" xml:space="preserve">
+    <value>上一个</value>
+  </data>
+  <data name="ContextMenuDynChapterBase" xml:space="preserve">
+    <value>章节 </value>
+  </data>
+  <data name="ContextMenuDynTitlePrefix" xml:space="preserve">
+    <value>标题：</value>
+  </data>
+  <data name="ContextMenuDynTitleBase" xml:space="preserve">
+    <value>标题：</value>
+  </data>
+  <data name="ContextMenuDynEditionBase" xml:space="preserve">
+    <value>版本：</value>
+  </data>
+  <data name="ContextMenuDynNextFile" xml:space="preserve">
+    <value>下一个文件</value>
+  </data>
+  <data name="ContextMenuDynPreviousFile" xml:space="preserve">
+    <value>上一个文件</value>
+  </data>
+  <data name="ContextMenuDynShuffleOrder" xml:space="preserve">
+    <value>打乱顺序</value>
+  </data>
+  <data name="MainPageOpenButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="MainPageOpenText.Text" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="MainPageOpenFolderItem.Text" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="MainPageNowPlayingText.Text" xml:space="preserve">
+    <value>未打开媒体</value>
+  </data>
+  <data name="MainPageCaptureButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>截取画面</value>
+  </data>
+  <data name="MainPageCaptureButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>截取画面（右键查看更多选项）</value>
+  </data>
+  <data name="MainPageCaptureWithSubtitlesItem.Text" xml:space="preserve">
+    <value>截取画面（含字幕）</value>
+  </data>
+  <data name="MainPageCaptureVideoOnlyItem.Text" xml:space="preserve">
+    <value>截取画面（不含字幕）</value>
+  </data>
+  <data name="MainPageOpenCaptureFolderItem.Text" xml:space="preserve">
+    <value>打开截图文件夹</value>
+  </data>
+  <data name="MainPageSettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="MainPagePreviousChapterButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>上一章</value>
+  </data>
+  <data name="MainPageSeekBackwardButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>后退 10 秒</value>
+  </data>
+  <data name="MainPagePlayButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>播放/暂停</value>
+  </data>
+  <data name="MainPageSeekForwardButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>快进 10 秒</value>
+  </data>
+  <data name="MainPageNextChapterButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>下一章</value>
+  </data>
+  <data name="MainPageShuffleButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>随机播放</value>
+  </data>
+  <data name="MainPageShuffleButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>启用随机播放</value>
+  </data>
+  <data name="MainPageMediaInfoButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>媒体信息</value>
+  </data>
+  <data name="MainPageMediaInfoButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>媒体信息（Ctrl+I）</value>
+  </data>
+  <data name="MainPageLoopButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>循环播放</value>
+  </data>
+  <data name="MainPageLoopButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>启用循环播放</value>
+  </data>
+  <data name="MainPageTimeDisplayHost.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>时间显示选项</value>
+  </data>
+  <data name="MainPageRemainingTimeItem.Text" xml:space="preserve">
+    <value>剩余时间</value>
+  </data>
+  <data name="MainPageHighPrecisionTimeItem.Text" xml:space="preserve">
+    <value>高精度</value>
+  </data>
+  <data name="MainPageShowPercentageItem.Text" xml:space="preserve">
+    <value>显示百分比</value>
+  </data>
+  <data name="MainPageSpeedButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>播放速度</value>
+  </data>
+  <data name="MainPageTracksButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>音频与字幕</value>
+  </data>
+  <data name="MainPageTracksButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>音频与字幕</value>
+  </data>
+  <data name="MainPageStatsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>播放统计</value>
+  </data>
+  <data name="MainPageStatsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>播放统计</value>
+  </data>
+  <data name="MainPagePipButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>画中画（Ctrl+P）</value>
+  </data>
+  <data name="MainPageDynTimeDisplayOptions" xml:space="preserve">
+    <value>时间显示选项</value>
+  </data>
+  <data name="MainPageDynBackToWindow" xml:space="preserve">
+    <value>返回窗口（Ctrl+P）</value>
+  </data>
+  <data name="MainPageDynPictureInPicture" xml:space="preserve">
+    <value>画中画（Ctrl+P）</value>
+  </data>
+  <data name="MainPageDynPlaybackComponentMissing" xml:space="preserve">
+    <value>未找到播放组件</value>
+  </data>
+  <data name="MainPageDynNoMediaOpen" xml:space="preserve">
+    <value>未打开媒体</value>
+  </data>
+  <data name="MainPageDynPreparingPlayer" xml:space="preserve">
+    <value>正在准备播放器…</value>
+  </data>
+  <data name="MainPageDynPreviousFile" xml:space="preserve">
+    <value>上一个文件</value>
+  </data>
+  <data name="MainPageDynNextFile" xml:space="preserve">
+    <value>下一个文件</value>
+  </data>
+  <data name="MainPageDynMediaFiles" xml:space="preserve">
+    <value>媒体文件</value>
+  </data>
+  <data name="MainPageDynVideoFiles" xml:space="preserve">
+    <value>视频文件</value>
+  </data>
+  <data name="MainPageDynAudioFiles" xml:space="preserve">
+    <value>音频文件</value>
+  </data>
+  <data name="MainPageDynPlaylistsDiscImages" xml:space="preserve">
+    <value>播放列表与光盘镜像</value>
+  </data>
+  <data name="MainPageDynImageFiles" xml:space="preserve">
+    <value>图像文件</value>
+  </data>
+  <data name="MainPageDynAllFiles" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="MainPageDynOpenMedia" xml:space="preserve">
+    <value>打开媒体</value>
+  </data>
+  <data name="MainPageDynPlayAgain" xml:space="preserve">
+    <value>重新播放</value>
+  </data>
+  <data name="MainPageDynPause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="MainPageDynPlay" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="MainPageDynDisableRepeat" xml:space="preserve">
+    <value>关闭循环播放</value>
+  </data>
+  <data name="MainPageDynEnableRepeat" xml:space="preserve">
+    <value>启用循环播放</value>
+  </data>
+  <data name="MainPageDynDisableShuffle" xml:space="preserve">
+    <value>关闭随机播放</value>
+  </data>
+  <data name="MainPageDynEnableShuffle" xml:space="preserve">
+    <value>启用随机播放</value>
+  </data>
+  <data name="MainPageDynForcedSuffix" xml:space="preserve">
+    <value>  ·  强制</value>
+  </data>
+  <data name="MainPageDynExternalSuffix" xml:space="preserve">
+    <value>  ·  外部</value>
+  </data>
+  <data name="MainPageDynDefaultSuffix" xml:space="preserve">
+    <value>  ·  默认</value>
+  </data>
+  <data name="MainPageDynNoAudio" xml:space="preserve">
+    <value>无音频</value>
+  </data>
+  <data name="MainPageDynDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="MainPageDynAudioHeader" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="MainPageDynAudioBase" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="MainPageDynSubtitlesHeader" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="MainPageDynSubtitleBase" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="MainPageDynChapterBase" xml:space="preserve">
+    <value>章节 </value>
+  </data>
+  <data name="MainPageDynPreviousChapter" xml:space="preserve">
+    <value>上一章</value>
+  </data>
+  <data name="MainPageDynNextChapter" xml:space="preserve">
+    <value>下一章</value>
+  </data>
+  <data name="ContextMenuOsdPlaylistShuffled" xml:space="preserve">
+    <value>播放列表：已打乱顺序</value>
+  </data>
+  <data name="ContextMenuOsdAspectOriginal" xml:space="preserve">
+    <value>宽高比：原始</value>
+  </data>
+  <data name="ContextMenuOsdAspect169" xml:space="preserve">
+    <value>宽高比：16:9</value>
+  </data>
+  <data name="ContextMenuOsdAspect43" xml:space="preserve">
+    <value>宽高比：4:3</value>
+  </data>
+  <data name="ContextMenuOsdAspect235" xml:space="preserve">
+    <value>宽高比：2.35:1</value>
+  </data>
+  <data name="OsdLoopEnabled" xml:space="preserve">
+    <value>文件循环：已启用</value>
+  </data>
+  <data name="OsdLoopDisabled" xml:space="preserve">
+    <value>文件循环：已关闭</value>
+  </data>
+  <data name="OsdNextChapter" xml:space="preserve">
+    <value>下一章</value>
+  </data>
+  <data name="OsdPreviousChapter" xml:space="preserve">
+    <value>上一章</value>
+  </data>
+  <data name="OsdTitlePrefix" xml:space="preserve">
+    <value>标题：</value>
+  </data>
+  <data name="OsdEditionPrefix" xml:space="preserve">
+    <value>版本：</value>
+  </data>
+  <data name="OsdDecimalSeparator" xml:space="preserve">
+    <value>.</value>
+  </data>
+  <data name="OsdSpeedPrefix" xml:space="preserve">
+    <value>速度：</value>
+  </data>
+  <data name="OsdSubtitleColorPrefix" xml:space="preserve">
+    <value>字幕颜色：</value>
+  </data>
+  <data name="OsdSubtitleColorIceWhite" xml:space="preserve">
+    <value>冰白</value>
+  </data>
+  <data name="OsdSubtitleColorGold" xml:space="preserve">
+    <value>金色</value>
+  </data>
+  <data name="OsdScreenshotWithSubtitlesSaved" xml:space="preserve">
+    <value>截图已保存</value>
+  </data>
+  <data name="OsdScreenshotVideoOnlySaved" xml:space="preserve">
+    <value>截图已保存（不含字幕）</value>
+  </data>
+  <data name="OsdProfileDisabled" xml:space="preserve">
+    <value>预设已停用</value>
+  </data>
+  <data name="OsdProfilePrefix" xml:space="preserve">
+    <value>预设：</value>
+  </data>
+  <data name="OsdTrackAudio" xml:space="preserve">
+    <value>音轨</value>
+  </data>
+  <data name="OsdTrackVideo" xml:space="preserve">
+    <value>视频轨</value>
+  </data>
+  <data name="OsdTrackSecondarySubtitle" xml:space="preserve">
+    <value>次字幕</value>
+  </data>
+  <data name="OsdTrackSubtitle" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="OsdTrackDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="OsdAlwaysOnTopEnabled" xml:space="preserve">
+    <value>始终置顶：已启用</value>
+  </data>
+  <data name="OsdAlwaysOnTopDisabled" xml:space="preserve">
+    <value>始终置顶：已关闭</value>
+  </data>
+  <data name="OsdBorderlessWindowOnly" xml:space="preserve">
+    <value>无边框模式仅在窗口模式下可用</value>
+  </data>
+  <data name="OsdBorderlessEnabled" xml:space="preserve">
+    <value>无边框窗口：已启用</value>
+  </data>
+  <data name="OsdBorderlessDisabled" xml:space="preserve">
+    <value>无边框窗口：已关闭</value>
+  </data>
+  <data name="TaskbarPrevious" xml:space="preserve">
+    <value>上一项</value>
+  </data>
+  <data name="TaskbarPlay" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="TaskbarPause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="TaskbarNext" xml:space="preserve">
+    <value>下一项</value>
+  </data>
+  <data name="NativeEmptyStateTitle" xml:space="preserve">
+    <value>准备就绪</value>
+  </data>
+  <data name="NativeEmptyStateSubtitle" xml:space="preserve">
+    <value>拖入文件、文件夹或粘贴链接即可开始</value>
+  </data>
+  <data name="PickerOpenFolderDisc" xml:space="preserve">
+    <value>打开文件夹、DVD 或蓝光</value>
+  </data>
+  <data name="PickerOpenBluRayIso" xml:space="preserve">
+    <value>打开蓝光 ISO 镜像</value>
+  </data>
+  <data name="PickerOpenDvdIso" xml:space="preserve">
+    <value>打开 DVD ISO 镜像</value>
+  </data>
+  <data name="OsdTimeUnknownDuration" xml:space="preserve">
+    <value>${playback-time:--:--}${?duration: / ${duration}}${!duration: / 时长未知}</value>
+  </data>
+  <data name="InputOsd_DA559476" xml:space="preserve">
+    <value>${?video-unscaled==yes:🎞 不缩放视频：是}${?video-unscaled==no:🎞 不缩放视频：否}</value>
+  </data>
+  <data name="InputOsd_5A95AC3C" xml:space="preserve">
+    <value>⏭ 下一个文件</value>
+  </data>
+  <data name="InputOsd_7DA10311" xml:space="preserve">
+    <value>⏮ 上一个文件</value>
+  </data>
+  <data name="InputOsd_CBC485DE" xml:space="preserve">
+    <value>⏭ 下一章</value>
+  </data>
+  <data name="InputOsd_0C8494AB" xml:space="preserve">
+    <value>⏮ 上一章</value>
+  </data>
+  <data name="InputOsd_E912054E" xml:space="preserve">
+    <value>▶\| 下一帧</value>
+  </data>
+  <data name="InputOsd_230BB556" xml:space="preserve">
+    <value>\|◀ 上一帧</value>
+  </data>
+  <data name="InputOsd_22318A79" xml:space="preserve">
+    <value>⏩ +5 秒</value>
+  </data>
+  <data name="InputOsd_1C85E8A0" xml:space="preserve">
+    <value>⏪ -5 秒</value>
+  </data>
+  <data name="InputOsd_63C8A7B7" xml:space="preserve">
+    <value>⏩ +30 秒</value>
+  </data>
+  <data name="InputOsd_9D5F4716" xml:space="preserve">
+    <value>⏪ -30 秒</value>
+  </data>
+  <data name="InputOsd_9FF48CDC" xml:space="preserve">
+    <value>⏩ +5 分钟</value>
+  </data>
+  <data name="InputOsd_1B39E3DD" xml:space="preserve">
+    <value>⏪ -5 分钟</value>
+  </data>
+  <data name="InputOsd_D395024F" xml:space="preserve">
+    <value>🎬 版本：${edition:不可用}</value>
+  </data>
+  <data name="InputOsd_C2176A16" xml:space="preserve">
+    <value>🎞 视频轨：${?video==no:无}${!video==no:${video}}</value>
+  </data>
+  <data name="InputOsd_03D79FC1" xml:space="preserve">
+    <value>🎨 对比度：${contrast}</value>
+  </data>
+  <data name="InputOsd_2BA46398" xml:space="preserve">
+    <value>☀ 亮度：${brightness}</value>
+  </data>
+  <data name="InputOsd_E1B25C32" xml:space="preserve">
+    <value>🌗 伽马：${gamma}</value>
+  </data>
+  <data name="InputOsd_4E54FC13" xml:space="preserve">
+    <value>🌈 饱和度：${saturation}</value>
+  </data>
+  <data name="InputOsd_FF9D33E0" xml:space="preserve">
+    <value>📸 截图已保存</value>
+  </data>
+  <data name="InputOsd_9D9ED054" xml:space="preserve">
+    <value>📸 截图已保存（不含字幕）</value>
+  </data>
+  <data name="InputOsd_E617D61A" xml:space="preserve">
+    <value>📐 宽高比：${video-aspect-override}</value>
+  </data>
+  <data name="InputOsd_856A1315" xml:space="preserve">
+    <value>🔄 旋转：${video-rotate}°</value>
+  </data>
+  <data name="InputOsd_8D810E51" xml:space="preserve">
+    <value>${?deband==yes:🔲 去色带：已启用}${?deband==no:🔲 去色带：已关闭}</value>
+  </data>
+  <data name="InputOsd_544197E0" xml:space="preserve">
+    <value>${?deinterlace==yes:📺 反交错：已启用 }${?deinterlace==no:📺 反交错：已关闭 }${?deinterlace==auto:📺 反交错：自动 }</value>
+  </data>
+  <data name="InputOsd_32BCAFB5" xml:space="preserve">
+    <value>🔊 音轨：${?audio==no:无}${!audio==no:${audio}}</value>
+  </data>
+  <data name="InputOsd_3DE6D4A9" xml:space="preserve">
+    <value>🔊 音频延迟：${audio-delay} 秒</value>
+  </data>
+  <data name="InputOsd_2EDE300A" xml:space="preserve">
+    <value>💬 字幕：${?sid==no:关闭}${!sid==no:${sid}}</value>
+  </data>
+  <data name="InputOsd_6F1F9925" xml:space="preserve">
+    <value>${?sub-visibility==yes:💬 字幕：显示}${?sub-visibility==no:💬 字幕：隐藏}</value>
+  </data>
+  <data name="InputOsd_06CF7378" xml:space="preserve">
+    <value>💬 字幕延迟：${sub-delay} 秒</value>
+  </data>
+  <data name="InputOsd_AF007766" xml:space="preserve">
+    <value>💬 字幕位置：${sub-pos}</value>
+  </data>
+  <data name="InputOsd_6BCC7814" xml:space="preserve">
+    <value>💬 次字幕：${?secondary-sid==no:关闭}${!secondary-sid==no:${secondary-sid}}</value>
+  </data>
+  <data name="InputOsd_1EADAC4D" xml:space="preserve">
+    <value>${?secondary-sub-visibility==yes:💬 次字幕：显示}${?secondary-sub-visibility==no:💬 次字幕：隐藏}</value>
+  </data>
+  <data name="InputOsd_C27262C6" xml:space="preserve">
+    <value>💬 次字幕延迟：${secondary-sub-delay} 秒</value>
+  </data>
+  <data name="InputOsd_385C76A8" xml:space="preserve">
+    <value>💬 次字幕位置：${secondary-sub-pos}</value>
+  </data>
+  <data name="InputOsd_82893A8A" xml:space="preserve">
+    <value>💬 字幕缩放：${sub-scale}</value>
+  </data>
+  <data name="InputOsd_8682EF5A" xml:space="preserve">
+    <value>🔍 缩放：${video-zoom}</value>
+  </data>
+  <data name="InputOsd_EE48AB17" xml:space="preserve">
+    <value>↔ 水平平移：${video-pan-x}</value>
+  </data>
+  <data name="InputOsd_DB6F6F8A" xml:space="preserve">
+    <value>↕ 垂直平移：${video-pan-y}</value>
+  </data>
+  <data name="InputOsd_70614FDB" xml:space="preserve">
+    <value> 平移缩放：${panscan}</value>
+  </data>
+  <data name="InputOsd_1E7B043A" xml:space="preserve">
+    <value>🔄 平移缩放已重置</value>
+  </data>
+  <data name="InputOsd_95DADEFC" xml:space="preserve">
+    <value>⏱ 速度：${speed}x</value>
+  </data>
+  <data name="InputOsd_C31219D1" xml:space="preserve">
+    <value>⏱ 速度：${speed}x（减半）</value>
+  </data>
+  <data name="InputOsd_D7339249" xml:space="preserve">
+    <value>⏱ 速度：${speed}x（加倍）</value>
+  </data>
+  <data name="InputOsd_40C0811C" xml:space="preserve">
+    <value>🔊 音量：${volume}%</value>
+  </data>
+  <data name="InputOsd_E05C62BF" xml:space="preserve">
+    <value>${?mute==yes:🔇 静音：是 }${?mute==no:🔊 静音：否 }</value>
+  </data>
+  <data name="InputOsd_64FD781F" xml:space="preserve">
+    <value>🖥 窗口大小：${window-scale}x</value>
+  </data>
+  <data name="InputOsd_AC5C8DA1" xml:space="preserve">
+    <value>🖥 窗口：50%</value>
+  </data>
+  <data name="InputOsd_2F313955" xml:space="preserve">
+    <value>🖥 窗口：100%</value>
+  </data>
+  <data name="InputOsd_00D84406" xml:space="preserve">
+    <value>🖥 窗口：200%</value>
+  </data>
+  <data name="InputOsd_5F34F877" xml:space="preserve">
+    <value>🖥 窗口：300%</value>
+  </data>
+  <data name="InputOsd_26401007" xml:space="preserve">
+    <value>🕐 已切换时间 OSD</value>
+  </data>
+  <data name="InputOsd_62AA4BD4" xml:space="preserve">
+    <value>📸 内容截图已保存</value>
+  </data>
+  <data name="InputOsd_9A301A40" xml:space="preserve">
+    <value>🔁 A-B 循环：${?ab-loop-a==no:关闭}${!ab-loop-a==no:${ab-loop-a}} → ${?ab-loop-b==no:关闭}${!ab-loop-b==no:${ab-loop-b}}</value>
+  </data>
+  <data name="InputOsd_D1554433" xml:space="preserve">
+    <value>${?loop-file==inf:🔁 文件循环：已启用 }${?loop-file==no:🔁 文件循环：已关闭 }</value>
+  </data>
+  <data name="InputOsd_E16E6CB4" xml:space="preserve">
+    <value>⚙ 硬件解码：${?hwdec==auto:自动 }${?hwdec==no:关闭 }</value>
+  </data>
+  <data name="InputOsd_DD4F0D62" xml:space="preserve">
+    <value>🎞 当前帧：${estimated-frame-number} / ${estimated-frame-count}</value>
+  </data>
+  <data name="InputOsd_7867A5E2" xml:space="preserve">
+    <value>💬 上一个字幕：${?sid==no:关闭}${!sid==no:${sid}}</value>
+  </data>
+  <data name="InputOsd_59422685" xml:space="preserve">
+    <value>📐 宽高比（反向）：${video-aspect-override}</value>
+  </data>
+  <data name="InputOsd_7258D200" xml:space="preserve">
+    <value>💬 字幕（视频属性）：${?sub-ass-use-video-data==none:无 ✖}${?sub-ass-use-video-data==all:全部 ✔}${?sub-ass-use-video-data==aspect-ratio:宽高比 📐}</value>
+  </data>
+  <data name="InputOsd_BDFA5674" xml:space="preserve">
+    <value>💬 字幕样式（ASS）：${?sub-ass-override==no:原始样式 🎬}${?sub-ass-override==force:强制自定义样式 🎨}${?sub-ass-override==strip:纯文本（无格式）✖}</value>
+  </data>
+  <data name="InputOsd_93E1EE3D" xml:space="preserve">
+    <value>HDR 峰值：${target-peak}</value>
+  </data>
+  <data name="InputOsd_6B5ED844" xml:space="preserve">
+    <value>缩小：${dscale}</value>
+  </data>
+  <data name="PickerIsoImageFilter" xml:space="preserve">
+    <value>ISO 光盘镜像</value>
+  </data>
+  <data name="PickerAllFilesFilter" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="DiscTitlePrefix" xml:space="preserve">
+    <value>标题：</value>
+  </data>
+  <data name="AudioDeviceSystemDefault" xml:space="preserve">
+    <value>系统默认</value>
+  </data>
+  <data name="AudioDeviceDefaultPrefix" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="NativeContextMenuErrorPrefix" xml:space="preserve">
+    <value>右键菜单错误：</value>
+  </data>
+  <data name="SettingsDyn_1DE23BC0" xml:space="preserve">
+    <value>播放引擎拒绝了 </value>
+  </data>
+  <data name="SettingsDyn_8B33368E" xml:space="preserve">
+    <value>保存设置到磁盘失败。</value>
+  </data>
+  <data name="SettingsDyn_18F81F2C" xml:space="preserve">
+    <value>选项已保存，但播放引擎重启失败。</value>
+  </data>
+  <data name="SettingsDyn_7F54C36A" xml:space="preserve">
+    <value>播放引擎不可用，无法校验该文件。</value>
+  </data>
+  <data name="SettingsDyn_7F7EB683" xml:space="preserve">
+    <value>播放引擎启动校验失败。</value>
+  </data>
+  <data name="SettingsDyn_766EA6D3" xml:space="preserve">
+    <value>。已应用，不影响当前播放。</value>
+  </data>
+  <data name="SettingsDyn_5D890282" xml:space="preserve">
+    <value>。已保存；将在播放引擎下次启动时应用。</value>
+  </data>
+  <data name="SettingsDyn_6CC0165E" xml:space="preserve">
+    <value>。将在播放器启动时应用。</value>
+  </data>
+  <data name="MainPageLiveSourceBadge.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>直播</value>
+  </data>
+  <data name="MainPageLiveSourceBadgeText.Text" xml:space="preserve">
+    <value>直播</value>
+  </data>
+  <data name="SettingsDyn_6FC53BE5" xml:space="preserve">
+    <value>留空则由 yt-dlp 自动选择；仅在需要自定义格式时填写</value>
+  </data>
+  <data name="SettingsDyn_30A97C4D" xml:space="preserve">
+    <value>自动（推荐）</value>
+  </data>
+  <data name="SettingsInstanceModeTitle.Text" xml:space="preserve">
+    <value>应用实例</value>
+  </data>
+  <data name="SettingsInstanceModeDescription.Text" xml:space="preserve">
+    <value>选择新启动时复用当前窗口还是打开新窗口</value>
+  </data>
+  <data name="SettingsInstanceModeSingle.Content" xml:space="preserve">
+    <value>单实例</value>
+  </data>
+  <data name="SettingsInstanceModeMultiple.Content" xml:space="preserve">
+    <value>多实例</value>
+  </data>
+  <data name="SettingsWindowFollowVideoTitle.Text" xml:space="preserve">
+    <value>窗口适配视频</value>
+  </data>
+  <data name="SettingsWindowFollowVideoDescription.Text" xml:space="preserve">
+    <value>动态调整窗口大小与宽高比以匹配媒体</value>
+  </data>
+  <data name="SettingsRememberWindowSizeTitle.Text" xml:space="preserve">
+    <value>记住窗口大小</value>
+  </data>
+  <data name="SettingsRememberWindowSizeDescription.Text" xml:space="preserve">
+    <value>HC Player 启动时恢复上次的普通窗口大小</value>
+  </data>
+  <data name="SettingsRememberWindowPositionTitle.Text" xml:space="preserve">
+    <value>记住窗口位置</value>
+  </data>
+  <data name="SettingsRememberWindowPositionDescription.Text" xml:space="preserve">
+    <value>HC Player 启动时恢复上次使用的窗口位置</value>
+  </data>
+  <data name="SettingsCompactContextMenuTitle.Text" xml:space="preserve">
+    <value>紧凑右键菜单</value>
+  </data>
+  <data name="SettingsCompactContextMenuDescription.Text" xml:space="preserve">
+    <value>右键菜单中只显示常用命令</value>
+  </data>
+  <data name="SettingsAudioExclusiveTitle.Text" xml:space="preserve">
+    <value>独占音频模式</value>
+  </data>
+  <data name="SettingsAudioExclusiveDescription.Text" xml:space="preserve">
+    <value>输出音频期间，由 HC Player 独占所选设备</value>
+  </data>
+  <data name="SettingsDeinterlaceTitle.Text" xml:space="preserve">
+    <value>反交错</value>
+  </data>
+  <data name="SettingsDeinterlaceDescription.Text" xml:space="preserve">
+    <value>消除隔行视频中的梳状伪影；播放时按 D 键可在各模式间切换</value>
+  </data>
+  <data name="SettingsDeinterlaceOff.Content" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="SettingsDeinterlaceOn.Content" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="SettingsDeinterlaceAuto.Content" xml:space="preserve">
+    <value>自动</value>
+  </data>
+
+  <data name="SettingsHelpSection.Text" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="SettingsKeyboardShortcutsTitle.Text" xml:space="preserve">
+    <value>键盘快捷键</value>
+  </data>
+  <data name="SettingsKeyboardShortcutsDescription.Text" xml:space="preserve">
+    <value>查看 HC Player 中所有可用的键盘命令</value>
+  </data>
+  <data name="SettingsKeyboardShortcutsButton.Text" xml:space="preserve">
+    <value>查看快捷键</value>
+  </data>
+  <data name="KeyboardShortcutsFlyoutTitle.Text" xml:space="preserve">
+    <value>键盘快捷键</value>
+  </data>
+  <data name="KeyboardShortcutsFlyoutDescription.Text" xml:space="preserve">
+    <value>HC Player 当前定义的命令，以及 mpv 键盘预设</value>
+  </data>
+  <data name="KeyboardShortcutsFlyoutAvailability.Text" xml:space="preserve">
+    <value>侧边面板关闭时，播放快捷键才会生效</value>
+  </data>
+  <data name="KeyboardShortcutsProfileNote.Text" xml:space="preserve">
+    <value>存在对应槽位时，导入的预设会优先占用 F1–F12；未占用时，F11/F12 仍用于控制播放列表。</value>
+  </data>
+  <data name="ShortcutSectionAppWindow.Text" xml:space="preserve">
+    <value>应用与窗口</value>
+  </data>
+  <data name="ShortcutSectionPlayback.Text" xml:space="preserve">
+    <value>播放与导航</value>
+  </data>
+  <data name="ShortcutSectionVideo.Text" xml:space="preserve">
+    <value>视频与画面</value>
+  </data>
+  <data name="ShortcutSectionPanScan.Text" xml:space="preserve">
+    <value>画面缩放与平移</value>
+  </data>
+  <data name="ShortcutSectionAudio.Text" xml:space="preserve">
+    <value>音频与音量</value>
+  </data>
+  <data name="ShortcutSectionSubtitles.Text" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="ShortcutSectionCapture.Text" xml:space="preserve">
+    <value>截图</value>
+  </data>
+  <data name="ShortcutSectionWindowOsd.Text" xml:space="preserve">
+    <value>窗口与 OSD</value>
+  </data>
+  <data name="ShortcutAction001.Text" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="ShortcutAction002.Text" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="ShortcutAction003.Text" xml:space="preserve">
+    <value>从剪贴板打开媒体</value>
+  </data>
+  <data name="ShortcutAction004.Text" xml:space="preserve">
+    <value>停止播放并清空当前媒体</value>
+  </data>
+  <data name="ShortcutAction005.Text" xml:space="preserve">
+    <value>打开设置</value>
+  </data>
+  <data name="ShortcutAction006.Text" xml:space="preserve">
+    <value>切换全屏</value>
+  </data>
+  <data name="ShortcutAction007.Text" xml:space="preserve">
+    <value>退出全屏</value>
+  </data>
+  <data name="ShortcutAction008.Text" xml:space="preserve">
+    <value>切换始终置顶</value>
+  </data>
+  <data name="ShortcutAction009.Text" xml:space="preserve">
+    <value>切换无边框窗口</value>
+  </data>
+  <data name="ShortcutAction010.Text" xml:space="preserve">
+    <value>显示/隐藏统计信息</value>
+  </data>
+  <data name="ShortcutAction011.Text" xml:space="preserve">
+    <value>打开 mpv 控制台</value>
+  </data>
+  <data name="ShortcutAction012.Text" xml:space="preserve">
+    <value>关闭 HC Player</value>
+  </data>
+  <data name="ShortcutAction013.Text" xml:space="preserve">
+    <value>在存在对应预设时应用该导入预设</value>
+  </data>
+  <data name="ShortcutAction014.Text" xml:space="preserve">
+    <value>播放/暂停</value>
+  </data>
+  <data name="ShortcutAction015.Text" xml:space="preserve">
+    <value>上一个/下一个播放列表项目</value>
+  </data>
+  <data name="ShortcutAction016.Text" xml:space="preserve">
+    <value>上一章/下一章</value>
+  </data>
+  <data name="ShortcutAction017.Text" xml:space="preserve">
+    <value>上一帧/下一帧</value>
+  </data>
+  <data name="ShortcutAction018.Text" xml:space="preserve">
+    <value>后退/快进 5 秒</value>
+  </data>
+  <data name="ShortcutAction019.Text" xml:space="preserve">
+    <value>后退/快进 30 秒</value>
+  </data>
+  <data name="ShortcutAction020.Text" xml:space="preserve">
+    <value>后退/快进 5 分钟</value>
+  </data>
+  <data name="ShortcutAction021.Text" xml:space="preserve">
+    <value>切换媒体版本</value>
+  </data>
+  <data name="ShortcutAction022.Text" xml:space="preserve">
+    <value>显示当前帧号</value>
+  </data>
+  <data name="ShortcutAction023.Text" xml:space="preserve">
+    <value>切换不缩放视频</value>
+  </data>
+  <data name="ShortcutAction024.Text" xml:space="preserve">
+    <value>显示进度</value>
+  </data>
+  <data name="ShortcutAction025.Text" xml:space="preserve">
+    <value>设置 A–B 循环点</value>
+  </data>
+  <data name="ShortcutAction026.Text" xml:space="preserve">
+    <value>切换文件循环</value>
+  </data>
+  <data name="ShortcutAction027.Text" xml:space="preserve">
+    <value>切换硬件解码</value>
+  </data>
+  <data name="ShortcutAction028.Text" xml:space="preserve">
+    <value>逐步减慢/加快播放速度</value>
+  </data>
+  <data name="ShortcutAction029.Text" xml:space="preserve">
+    <value>播放速度减半/加倍</value>
+  </data>
+  <data name="ShortcutAction030.Text" xml:space="preserve">
+    <value>切换视频轨</value>
+  </data>
+  <data name="ShortcutAction031.Text" xml:space="preserve">
+    <value>降低/提高对比度</value>
+  </data>
+  <data name="ShortcutAction032.Text" xml:space="preserve">
+    <value>降低/提高亮度</value>
+  </data>
+  <data name="ShortcutAction033.Text" xml:space="preserve">
+    <value>降低/提高伽马</value>
+  </data>
+  <data name="ShortcutAction034.Text" xml:space="preserve">
+    <value>降低/提高饱和度</value>
+  </data>
+  <data name="ShortcutAction035.Text" xml:space="preserve">
+    <value>切换宽高比</value>
+  </data>
+  <data name="ShortcutAction036.Text" xml:space="preserve">
+    <value>反向切换宽高比</value>
+  </data>
+  <data name="ShortcutAction037.Text" xml:space="preserve">
+    <value>以 90° 为步进旋转画面</value>
+  </data>
+  <data name="ShortcutAction038.Text" xml:space="preserve">
+    <value>切换反交错</value>
+  </data>
+  <data name="ShortcutAction039.Text" xml:space="preserve">
+    <value>切换去色带</value>
+  </data>
+  <data name="ShortcutAction041.Text" xml:space="preserve">
+    <value>切换 HDR 目标峰值</value>
+  </data>
+  <data name="ShortcutAction042.Text" xml:space="preserve">
+    <value>切换缩小算法</value>
+  </data>
+  <data name="ShortcutAction043.Text" xml:space="preserve">
+    <value>放大/缩小画面</value>
+  </data>
+  <data name="ShortcutAction044.Text" xml:space="preserve">
+    <value>画面左移/右移</value>
+  </data>
+  <data name="ShortcutAction045.Text" xml:space="preserve">
+    <value>画面上移/下移</value>
+  </data>
+  <data name="ShortcutAction046.Text" xml:space="preserve">
+    <value>减小/增大平移缩放</value>
+  </data>
+  <data name="ShortcutAction047.Text" xml:space="preserve">
+    <value>重置缩放与位置</value>
+  </data>
+  <data name="ShortcutAction048.Text" xml:space="preserve">
+    <value>切换音轨</value>
+  </data>
+  <data name="ShortcutAction049.Text" xml:space="preserve">
+    <value>将音频延迟增加 0.1 秒</value>
+  </data>
+  <data name="ShortcutAction050.Text" xml:space="preserve">
+    <value>将音频延迟减少 0.1 秒</value>
+  </data>
+  <data name="ShortcutAction051.Text" xml:space="preserve">
+    <value>以 2% 为步进增大/减小音量</value>
+  </data>
+  <data name="ShortcutAction052.Text" xml:space="preserve">
+    <value>切换静音</value>
+  </data>
+  <data name="ShortcutAction053.Text" xml:space="preserve">
+    <value>下一个字幕轨</value>
+  </data>
+  <data name="ShortcutAction054.Text" xml:space="preserve">
+    <value>上一个字幕轨</value>
+  </data>
+  <data name="ShortcutAction055.Text" xml:space="preserve">
+    <value>显示/隐藏字幕</value>
+  </data>
+  <data name="ShortcutAction056.Text" xml:space="preserve">
+    <value>将字幕延后/提前 0.1 秒</value>
+  </data>
+  <data name="ShortcutAction057.Text" xml:space="preserve">
+    <value>上移/下移字幕位置</value>
+  </data>
+  <data name="ShortcutAction058.Text" xml:space="preserve">
+    <value>缩小/放大字幕</value>
+  </data>
+  <data name="ShortcutAction059.Text" xml:space="preserve">
+    <value>在冰白与金色之间切换字幕颜色</value>
+  </data>
+  <data name="ShortcutAction060.Text" xml:space="preserve">
+    <value>切换次字幕轨</value>
+  </data>
+  <data name="ShortcutAction061.Text" xml:space="preserve">
+    <value>显示/隐藏次字幕</value>
+  </data>
+  <data name="ShortcutAction062.Text" xml:space="preserve">
+    <value>将次字幕延后/提前 0.1 秒</value>
+  </data>
+  <data name="ShortcutAction063.Text" xml:space="preserve">
+    <value>上移/下移次字幕位置</value>
+  </data>
+  <data name="ShortcutAction064.Text" xml:space="preserve">
+    <value>切换 ASS 字幕对视频属性的使用方式</value>
+  </data>
+  <data name="ShortcutAction065.Text" xml:space="preserve">
+    <value>切换 ASS 字幕样式处理方式</value>
+  </data>
+  <data name="ShortcutAction066.Text" xml:space="preserve">
+    <value>保存含字幕的截图</value>
+  </data>
+  <data name="ShortcutAction067.Text" xml:space="preserve">
+    <value>保存不含字幕的截图</value>
+  </data>
+  <data name="ShortcutAction068.Text" xml:space="preserve">
+    <value>增大/减小窗口缩放</value>
+  </data>
+  <data name="ShortcutAction069.Text" xml:space="preserve">
+    <value>将窗口设为 50% / 100% / 200% / 300%</value>
+  </data>
+  <data name="ShortcutAction070.Text" xml:space="preserve">
+    <value>切换时间 OSD 级别</value>
+  </data>
+  <data name="SettingsMediaBadgesSection.Text" xml:space="preserve">
+    <value>媒体标识</value>
+  </data>
+  <data name="SettingsMediaBadgeStyleTitle.Text" xml:space="preserve">
+    <value>标识样式</value>
+  </data>
+  <data name="SettingsMediaBadgeStyleDescription.Text" xml:space="preserve">
+    <value>在 HC Player 默认外观与导入的标识包之间选择</value>
+  </data>
+  <data name="SettingsMediaBadgeStyleDefault.Content" xml:space="preserve">
+    <value>HC Player 默认</value>
+  </data>
+  <data name="SettingsMediaBadgeStyleCustom.Content" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="SettingsMediaBadgeCustomSetTitle.Text" xml:space="preserve">
+    <value>自定义标识包</value>
+  </data>
+  <data name="SettingsMediaBadgeCustomSetDescription.Text" xml:space="preserve">
+    <value>导入透明 PNG 或 SVG 文件；HC Player 会保持宽高比并自动适配每张图片</value>
+  </data>
+  <data name="SettingsMediaBadgeCustomSetHint.Text" xml:space="preserve">
+    <value>为获得最佳效果，紧贴内容裁剪图片。DVD 与蓝光标识仅在导入对应图标后显示</value>
+  </data>
+  <data name="SettingsMediaBadgeImportButton.Text" xml:space="preserve">
+    <value>导入标识包…</value>
+  </data>
+  <data name="SettingsMediaBadgeFormatButton.Text" xml:space="preserve">
+    <value>查看格式</value>
+  </data>
+  <data name="SettingsMediaBadgeFormatTitle.Text" xml:space="preserve">
+    <value>标识包格式</value>
+  </data>
+  <data name="SettingsMediaBadgeFormatDescription.Text" xml:space="preserve">
+    <value>使用 .png 或 .svg 文件，最大 8 MB。分辨率不限：HC Player 会无失真缩放。</value>
+  </data>
+  <data name="SettingsMediaBadgeRightsNotice.Text" xml:space="preserve">
+    <value>仅使用拥有使用权的图片</value>
+  </data>
+  <data name="SettingsMediaBadgeResetButton.Text" xml:space="preserve">
+    <value>恢复默认</value>
+  </data>
+  <data name="SettingsMediaBadgeSetStatus.Text" xml:space="preserve">
+    <value>尚未导入自定义标识包</value>
+  </data>
+  <data name="MediaBadgeFolderPickerTitle" xml:space="preserve">
+    <value>选择包含自定义标识的文件夹</value>
+  </data>
+  <data name="MediaBadgeFilesImported" xml:space="preserve">
+    <value>个标识文件已导入</value>
+  </data>
+  <data name="MediaBadgeImportFailed" xml:space="preserve">
+    <value>未导入任何兼容的标识</value>
+  </data>
+  <data name="MediaBadgeResetFailed" xml:space="preserve">
+    <value>恢复默认标识失败</value>
+  </data>
+  <data name="MediaBadgeNoCustomSet" xml:space="preserve">
+    <value>尚未导入自定义标识包</value>
+  </data>
+  <data name="SettingsMediaBadgeFileNames.Text" xml:space="preserve">
+    <value>DolbyAudio.Dark / DolbyAudio.Light&amp;#x0A;DolbyVision.Dark / DolbyVision.Light&amp;#x0A;DolbyAtmos.Dark / DolbyAtmos.Light&amp;#x0A;DTS.Dark / DTS.Light&amp;#x0A;DTSX.Dark / DTSX.Light&amp;#x0A;YouTube.Dark / YouTube.Light&amp;#x0A;HDR10Plus.Dark / HDR10Plus.Light&amp;#x0A;HDR.Dark / HDR.Light&amp;#x0A;DVD.Dark / DVD.Light&amp;#x0A;BluRay.Dark / BluRay.Light&amp;#x0A;&amp;#x0A;DVD.png 与 BluRay.png 也可同时适用于两种主题。分隔符可省略。</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualTitle.Text" xml:space="preserve">
+    <value>单个标识</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualDescription.Text" xml:space="preserve">
+    <value>文件名决定标识与主题</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualBadgeLabel.Text" xml:space="preserve">
+    <value>标识</value>
+  </data>
+  <data name="SettingsMediaBadgeVariantLabel.Text" xml:space="preserve">
+    <value>变体</value>
+  </data>
+  <data name="SettingsMediaBadgeVariantBoth.Content" xml:space="preserve">
+    <value>两种主题</value>
+  </data>
+  <data name="SettingsMediaBadgeVariantDark.Content" xml:space="preserve">
+    <value>深色主题</value>
+  </data>
+  <data name="SettingsMediaBadgeVariantLight.Content" xml:space="preserve">
+    <value>浅色主题</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualImportButton.Text" xml:space="preserve">
+    <value>导入图片…</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualRemoveButton.Text" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualStatus.Text" xml:space="preserve">
+    <value>仅用于文件名所指示的主题</value>
+  </data>
+  <data name="MediaBadgeFilePickerTitle" xml:space="preserve">
+    <value>选择标识图片</value>
+  </data>
+  <data name="MediaBadgeImageFilter" xml:space="preserve">
+    <value>标识图片 (*.png;*.svg)</value>
+  </data>
+  <data name="MediaBadgeIndividualImportFailed" xml:space="preserve">
+    <value>导入所选标识失败</value>
+  </data>
+  <data name="MediaBadgeIndividualImportedBoth" xml:space="preserve">
+    <value>已为浅色与深色两种主题导入标识</value>
+  </data>
+  <data name="MediaBadgeIndividualImportedOne" xml:space="preserve">
+    <value>已为所选变体导入标识</value>
+  </data>
+  <data name="MediaBadgeIndividualRemoveFailed" xml:space="preserve">
+    <value>移除所选标识失败</value>
+  </data>
+  <data name="MediaBadgeIndividualRemoved" xml:space="preserve">
+    <value>自定义标识已移除，将改用另一变体或默认标识</value>
+  </data>
+  <data name="MediaBadgeIndividualNothingToRemove" xml:space="preserve">
+    <value>当前选择没有自定义图片</value>
+  </data>
+  <data name="MediaBadgeCustomSetActive" xml:space="preserve">
+    <value>自定义标识包已启用</value>
+  </data>
+  <data name="MediaBadgeVariantStateCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="MediaBadgeVariantStateDefault" xml:space="preserve">
+    <value>HC Player 默认</value>
+  </data>
+  <data name="MediaBadgeVariantStateDark" xml:space="preserve">
+    <value>深色主题</value>
+  </data>
+  <data name="MediaBadgeVariantStateLight" xml:space="preserve">
+    <value>浅色主题</value>
+  </data>
+  <data name="SettingsMediaBadgeIndividualNaming.Text" xml:space="preserve">
+    <value>使用“标识名 + Dark/Light”；分隔符可省略。示例：DolbyVision.Dark.png</value>
+  </data>
+<data name="MediaBadgeFilenameInvalid" xml:space="preserve">
+    <value>文件名不受支持，命名示例：DolbyVision.Dark.png</value>
+  </data>
+  <data name="MediaBadgeFilenameThemeDark" xml:space="preserve">
+    <value>深色主题</value>
+  </data>
+  <data name="MediaBadgeFilenameThemeLight" xml:space="preserve">
+    <value>浅色主题</value>
+  </data>
+  <data name="MediaBadgeFilenameImported" xml:space="preserve">
+    <value>已导入</value>
+  </data>
+  <data name="SettingsProfilesQuickAccessTitle.Text" xml:space="preserve">
+    <value>快速访问预设</value>
+  </data>
+  <data name="SettingsProfilesQuickAccessDescription.Text" xml:space="preserve">
+    <value>在控制栏显示一个按钮，用于快速访问导入的预设</value>
+  </data>
+  <data name="MainPageProfilesButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>播放预设</value>
+  </data>
+  <data name="MainPageProfilesButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>播放预设</value>
+  </data>
+  <data name="MainPageDynDeactivateProfile" xml:space="preserve">
+    <value>停用预设</value>
+  </data>
+  <data name="SettingsTemporalScalerDisabledHint.Text" xml:space="preserve">
+    <value>启用时域插值后可用</value>
+  </data>
+  <data name="SettingsTemporalScalerOversample.Content" xml:space="preserve">
+    <value>oversample</value>
+  </data>
+  <data name="SettingsTemporalScalerLinear.Content" xml:space="preserve">
+    <value>linear</value>
+  </data>
+  <data name="SettingsTemporalScalerBox.Content" xml:space="preserve">
+    <value>box</value>
+  </data>
+  <data name="SettingsTemporalScalerTriangle.Content" xml:space="preserve">
+    <value>triangle</value>
+  </data>
+  <data name="SettingsTemporalScalerSphinx.Content" xml:space="preserve">
+    <value>sphinx</value>
+  </data>
+  <data name="SettingsTemporalScalerMitchell.Content" xml:space="preserve">
+    <value>mitchell</value>
+  </data>
+  <data name="SettingsTemporalScalerCatmullRom.Content" xml:space="preserve">
+    <value>catmull_rom</value>
+  </data>
+  <data name="SettingsWindowsIntegrationSection.Text" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="SettingsDefaultPlayerTitle.Text" xml:space="preserve">
+    <value>默认媒体播放器</value>
+  </data>
+  <data name="SettingsDefaultPlayerDescription.Text" xml:space="preserve">
+    <value>打开 Windows 设置，将 HC Player 设为受支持媒体格式的默认应用</value>
+  </data>
+  <data name="SettingsDefaultPlayerButton.Text" xml:space="preserve">
+    <value>设为默认</value>
+  </data>
+  <data name="MediaInfoField_8ED458CC" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="MediaInfoField_7D389638" xml:space="preserve">
+    <value>元素数量</value>
+  </data>
+  <data name="PlaylistHeaderTitle.Text" xml:space="preserve">
+    <value>播放队列</value>
+  </data>
+  <data name="PlaylistHeaderSubtitle.Text" xml:space="preserve">
+    <value>当前播放列表项目</value>
+  </data>
+  <data name="PlaylistPreviousWindowButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>上一页队列</value>
+  </data>
+  <data name="PlaylistNextWindowButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>下一页队列</value>
+  </data>
+  <data name="PlaylistMoreButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>更多队列选项</value>
+  </data>
+  <data name="PlaylistAddUrlMenuItem.Text" xml:space="preserve">
+    <value>添加链接到队列</value>
+  </data>
+  <data name="PlaylistAddUrlDialogTitle" xml:space="preserve">
+    <value>添加链接到队列</value>
+  </data>
+  <data name="PlaylistAddUrlPrimaryButton" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="PlaylistAddUrlCancelButton" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="PlaylistAddUrlHint" xml:space="preserve">
+    <value>粘贴 YouTube、HLS（.m3u8）或网络媒体的 HTTP/HTTPS 链接。</value>
+  </data>
+  <data name="PlaylistAddUrlInvalid" xml:space="preserve">
+    <value>输入以 http:// 或 https:// 开头的有效链接。</value>
+  </data>
+  <data name="PlaylistAddFolderMenuItem.Text" xml:space="preserve">
+    <value>添加文件夹到队列</value>
+  </data>
+  <data name="PlaylistAddFolderDialogTitle" xml:space="preserve">
+    <value>添加文件夹到队列</value>
+  </data>
+  <data name="PlaylistClearQueueMenuItem.Text" xml:space="preserve">
+    <value>清空队列</value>
+  </data>
+  <data name="PlaylistCloseButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="PlaylistEmptyText.Text" xml:space="preserve">
+    <value>队列为空</value>
+  </data>
+  <data name="PlaylistEmptyLabel" xml:space="preserve">
+    <value>队列为空</value>
+  </data>
+  <data name="PlaylistCurrentLabel" xml:space="preserve">
+    <value>正在播放</value>
+  </data>
+  <data name="PlaylistPausedLabel" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
+  <data name="PlaylistFinishedLabel" xml:space="preserve">
+    <value>已结束</value>
+  </data>
+  <data name="PlaylistAddButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>添加文件到队列</value>
+  </data>
+  <data name="PlaylistAddPlaylistsFilter" xml:space="preserve">
+    <value>播放列表</value>
+  </data>
+  <data name="PlaylistAddDialogTitle" xml:space="preserve">
+    <value>添加文件到队列</value>
+  </data>
+  <data name="PlaylistReorderLabel" xml:space="preserve">
+    <value>拖动以重新排序</value>
+  </data>
+  <data name="PlaylistRemoveLabel" xml:space="preserve">
+    <value>从队列中移除</value>
+  </data>
+  <data name="PlaylistRemoveSelectedLabel" xml:space="preserve">
+    <value>移除所选</value>
+  </data>
+  <data name="PlaylistItemLabel" xml:space="preserve">
+    <value>播放列表项目</value>
+  </data>
+  <data name="PlaylistExternalDropText.Text" xml:space="preserve">
+    <value>拖放到此处加入队列</value>
+  </data>
+  <data name="SettingsDyn_96B47888" xml:space="preserve">
+    <value>播放引擎不可用，无法校验 yt-dlp 选项。</value>
+  </data>
+  <data name="SettingsDyn_3D6947A0" xml:space="preserve">
+    <value>准备 yt-dlp 选项校验失败。</value>
+  </data>
+  <data name="SettingsDyn_93009E52" xml:space="preserve">
+    <value>ytdl-raw-options 语法无效。</value>
+  </data>
+  <data name="SettingsDyn_EDD4DDE6" xml:space="preserve">
+    <value>初始化 yt-dlp 选项校验失败。</value>
+  </data>
+  <data name="SettingsDyn_7BB8D651" xml:space="preserve">
+    <value>解析 ytdl-raw-options 失败。</value>
+  </data>
+  <data name="SettingsDyn_3A046176" xml:space="preserve">
+    <value>yt-dlp 不可用，无法校验高级选项。</value>
+  </data>
+  <data name="SettingsDyn_BE1272DD" xml:space="preserve">
+    <value>初始音量必须在 0 到 1000 之间。</value>
+  </data>
+  <data name="SettingsDyn_6843134C" xml:space="preserve">
+    <value>音量上限必须在 100 到 1000 之间。</value>
+  </data>
+  <data name="SettingsDyn_0EE5CFAD" xml:space="preserve">
+    <value>初始音量必须小于或等于音量上限。</value>
+  </data>
+  <data name="SettingsDyn_65D7ED84" xml:space="preserve">
+    <value>准备 yt-dlp 选项查询失败。</value>
+  </data>
+  <data name="SettingsDyn_25B0DDC5" xml:space="preserve">
+    <value>运行当前 yt-dlp 查询其选项失败。</value>
+  </data>
+  <data name="SettingsDyn_4F2D0A51" xml:space="preserve">
+    <value>查询当前 yt-dlp 支持的选项失败。</value>
+  </data>
+  <data name="SettingsDyn_181680E8" xml:space="preserve">
+    <value>当前 yt-dlp 未返回可识别的选项列表。</value>
+  </data>
+  <data name="SettingsDyn_6AB03FEC" xml:space="preserve">
+    <value>当前 yt-dlp 不识别该选项：</value>
+  </data>
+  <data name="ContextMenuB129.Text" xml:space="preserve">
+    <value>添加外部音轨…</value>
+  </data>
+  <data name="ContextMenuB130.Text" xml:space="preserve">
+    <value>添加外部字幕…</value>
+  </data>
+  <data name="PickerExternalAudioFilesFilter" xml:space="preserve">
+    <value>音频文件</value>
+  </data>
+  <data name="PickerExternalSubtitleFilesFilter" xml:space="preserve">
+    <value>字幕文件</value>
+  </data>
+  <data name="PickerExternalAudioTitle" xml:space="preserve">
+    <value>添加外部音轨</value>
+  </data>
+  <data name="PickerExternalSubtitleTitle" xml:space="preserve">
+    <value>添加外部字幕</value>
+  </data>
+  <data name="SettingsResetSection.Text" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="SettingsResetTitle.Text" xml:space="preserve">
+    <value>重置设置</value>
+  </data>
+  <data name="SettingsResetDescription.Text" xml:space="preserve">
+    <value>将 HC Player 的设置恢复为默认值，不会删除你的个人文件</value>
+  </data>
+  <data name="SettingsResetButton.Text" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="SettingsResetDialogTitle" xml:space="preserve">
+    <value>要重置设置吗？</value>
+  </data>
+  <data name="SettingsResetDialogMessage" xml:space="preserve">
+    <value>播放、视频、音频、字幕、界面、串流与截图设置都将恢复为默认值。当前主题、字体、着色器、标识、yt-dlp/Deno、截图与媒体文件均会保留。已导入的着色器仍会保留，但会被停用。未保存的更改将被放弃。</value>
+  </data>
+  <data name="SettingsResetDialogPrimary" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="SettingsResetDialogCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="SettingsResetSuccessTitle" xml:space="preserve">
+    <value>设置已重置</value>
+  </data>
+  <data name="SettingsResetSuccessMessage" xml:space="preserve">
+    <value>HC Player 下次启动时将应用默认设置。重启应用以生效。</value>
+  </data>
+  <data name="SettingsResetFailedTitle" xml:space="preserve">
+    <value>重置设置失败</value>
+  </data>
+  <data name="SettingsResetFailedMessage" xml:space="preserve">
+    <value>重置设置未能完成。</value>
+  </data>
+  <data name="SettingsDyn_85E8D934" xml:space="preserve">
+    <value>Windows ICC 配置文件</value>
+  </data>
+  <data name="SettingsDyn_79980472" xml:space="preserve">
+    <value>播放时自动使用与显示器关联的色彩配置文件进行色彩管理</value>
+  </data>
+  <data name="ShortcutAction071.Text" xml:space="preserve">
+    <value>打开媒体信息</value>
+  </data>
+  <data name="ShortcutAction072.Text" xml:space="preserve">
+    <value>切换画中画</value>
+  </data>
+  <data name="ShortcutAction073.Text" xml:space="preserve">
+    <value>打开播放队列</value>
+  </data>
+  <data name="SettingsDyn_3821F60F" xml:space="preserve">
+    <value>D3D11 图形 API 需要 d3d11 图形上下文。</value>
+  </data>
+  <data name="SettingsDyn_00520177" xml:space="preserve">
+    <value>Vulkan 图形 API 在 Windows 上需要 winvk 图形上下文。</value>
+  </data>
+  <data name="SettingsDyn_396B451D" xml:space="preserve">
+    <value>OpenGL 图形 API 在 Windows 上需要 win 或 angle 图形上下文。</value>
+  </data>
+  <data name="SettingsDyn_9E222085" xml:space="preserve">
+    <value>d3d11va 直通模式需要 gpu 或 gpu-next 视频输出。</value>
+  </data>
+  <data name="SettingsDyn_711CD492" xml:space="preserve">
+    <value>d3d11va 直通模式需要 d3d11 或 angle 图形上下文。</value>
+  </data>
+  <data name="SettingsDyn_3D0A33FD" xml:space="preserve">
+    <value>所选的色调映射模式需要 gpu-next 视频输出。</value>
+  </data>
+  <data name="SettingsDyn_66F57DB1" xml:space="preserve">
+    <value>target-colorspace-hint=yes 需要 gpu-next 视频输出。</value>
+  </data>
+  <data name="SettingsDyn_C4176441" xml:space="preserve">
+    <value>d3d11va 直通模式与 Vulkan 图形 API 不兼容。</value>
+  </data>
+  <data name="SettingsDyn_B9FB35FD" xml:space="preserve">
+    <value>d3d11va 直通模式配合 OpenGL 时需要 angle 图形上下文。</value>
+  </data>
+  <data name="SettingsDyn_2B582943" xml:space="preserve">
+    <value>target-colorspace-hint=yes 在 Windows 上需要 d3d11 或 winvk 图形上下文。</value>
+  </data>
+  <data name="SettingsDyn_7E120537" xml:space="preserve">
+    <value>新视频配置导致播放引擎启动失败，已恢复上一份配置。</value>
+  </data>
+  <data name="SettingsDyn_75A1DFE2" xml:space="preserve">
+    <value>更改未能完成，且引擎自动回滚失败。重启 HC Player 后再继续。</value>
+  </data>
+  <data name="SettingsDyn_4A3310A9" xml:space="preserve">
+    <value>新设置保存到磁盘失败，已恢复上一份配置。</value>
+  </data>
+  <data name="SettingsDyn_A9A762B8" xml:space="preserve">
+    <value>更改未能完成，且无法安全完成自动回滚。重启 HC Player 后再继续。</value>
+  </data>
+  <data name="SettingsTransportStyleTitle.Text" xml:space="preserve">
+    <value>控制栏样式</value>
+  </data>
+  <data name="SettingsTransportStyleDescription.Text" xml:space="preserve">
+    <value>选择底栏、极简或浮动控制栏</value>
+  </data>
+  <data name="SettingsTransportStyleClassic.Content" xml:space="preserve">
+    <value>底栏</value>
+  </data>
+  <data name="SettingsTransportStyleFloating.Content" xml:space="preserve">
+    <value>浮动</value>
+  </data>
+  <data name="SettingsTransportStyleMinimal.Content" xml:space="preserve">
+    <value>极简</value>
+  </data>
+  <data name="SettingsBarLayoutTitle.Text" xml:space="preserve">
+    <value>控制栏布局</value>
+  </data>
+  <data name="SettingsBarLayoutDescription.Text" xml:space="preserve">
+    <value>紧凑为两行；完整保留当前的三行控制栏</value>
+  </data>
+  <data name="SettingsBarLayoutCompact.Content" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="SettingsBarLayoutFull.Content" xml:space="preserve">
+    <value>完整</value>
+  </data>
+  <data name="MainPageMinimalPlayButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>播放/暂停</value>
+  </data>
+  <data name="MainPageMinimalSeekBackwardButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>后退 10 秒</value>
+  </data>
+  <data name="MainPageMinimalSeekForwardButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>快进 10 秒</value>
+  </data>
+  <data name="MainPageMinimalLoopButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>启用循环播放</value>
+  </data>
+  <data name="MainPageMinimalLoopButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>循环播放</value>
+  </data>
+  <data name="MainPageMinimalTracksButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>音频与字幕</value>
+  </data>
+  <data name="MainPageMinimalTracksButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>音频与字幕</value>
+  </data>
+  <data name="MainPageMinimalSpeedButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>播放速度</value>
+  </data>
+  <data name="MainPageMinimalMoreButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>更多控制</value>
+  </data>
+  <data name="MainPageDynMinimalOpenFile" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="MainPageDynMinimalOpenFolder" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="MainPageDynMinimalPlaylist" xml:space="preserve">
+    <value>播放列表</value>
+  </data>
+  <data name="MainPageDynMinimalRepeat" xml:space="preserve">
+    <value>循环播放</value>
+  </data>
+  <data name="MainPageDynMinimalShuffle" xml:space="preserve">
+    <value>随机播放</value>
+  </data>
+  <data name="MainPageMinimalSpeedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="MainPageDynMinimalProfiles" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="MainPageDynMinimalMediaInfo" xml:space="preserve">
+    <value>媒体信息</value>
+  </data>
+  <data name="MainPageDynMinimalStats" xml:space="preserve">
+    <value>播放统计</value>
+  </data>
+  <data name="MainPageDynMinimalCapture" xml:space="preserve">
+    <value>截图</value>
+  </data>
+  <data name="MainPageDynMinimalCaptureNoSubtitles" xml:space="preserve">
+    <value>截取画面（不含字幕）</value>
+  </data>
+  <data name="MainPageDynMinimalCaptureWithSubtitles" xml:space="preserve">
+    <value>截取画面（含字幕）</value>
+  </data>
+  <data name="MainPageDynMinimalCaptureFolder" xml:space="preserve">
+    <value>打开截图文件夹</value>
+  </data>
+  <data name="MainPageDynMinimalSettings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SettingsStartBorderlessTitle.Text" xml:space="preserve">
+    <value>启动时无边框</value>
+  </data>
+  <data name="SettingsStartBorderlessDescription.Text" xml:space="preserve">
+    <value>后续启动 HC Player 时默认无边框；播放时仍可按 B 键切换</value>
+  </data>
+  <data name="SettingsShowMediaTitleTitle.Text" xml:space="preserve">
+    <value>在标题栏显示媒体标题</value>
+  </data>
+  <data name="SettingsShowMediaTitleDescription.Text" xml:space="preserve">
+    <value>有媒体标题时显示标题，否则显示文件名</value>
+  </data>
+  <data name="SettingsCheckUpdatesButtonText.Text" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="MainPageDynSearchOnlineSubtitles" xml:space="preserve">
+    <value>在线搜索字幕…</value>
+  </data>
+  <data name="MainPageDynConfigureOpenSubtitles" xml:space="preserve">
+    <value>配置 OpenSubtitles…</value>
+  </data>
+  <data name="MainPageDynClose" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="MainPageDynSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="MainPageDynCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="MainPageDynConfigureOpenSubtitlesTitle" xml:space="preserve">
+    <value>配置 OpenSubtitles</value>
+  </data>
+  <data name="MainPageDynOpenSubsConfigIntro" xml:space="preserve">
+    <value>使用 OpenSubtitles.com 账号。API 密钥与用户名会保存在 HC Player 设置中。登录时可由 Windows 凭据管理器安全保存会话。</value>
+  </data>
+  <data name="MainPageDynOpenSubsApiKey" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="MainPageDynOpenSubsUsername" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="MainPageDynOpenSubsLanguage" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="MainPageDynOpenSubsLanguageHint" xml:space="preserve">
+    <value>可用逗号分隔多个语言代码，例如：pt-br, en, es。API 密钥可在 OpenSubtitles.com 账号中创建。</value>
+  </data>
+  <data name="MainPageDynOpenSubsConfigIncompleteTitle" xml:space="preserve">
+    <value>配置不完整</value>
+  </data>
+  <data name="MainPageDynOpenSubsConfigIncompleteMessage" xml:space="preserve">
+    <value>搜索字幕前需填写 API 密钥、用户名与语言。</value>
+  </data>
+  <data name="MainPageDynOpenSubsConfigSaveErrorTitle" xml:space="preserve">
+    <value>保存失败</value>
+  </data>
+  <data name="MainPageDynOpenSubsConfigSaveErrorMessage" xml:space="preserve">
+    <value>HC Player 保存 OpenSubtitles 配置失败。</value>
+  </data>
+  <data name="MainPageDynOpenSubsLocalFileTitle" xml:space="preserve">
+    <value>需要本地文件</value>
+  </data>
+  <data name="MainPageDynOpenSubsLocalFileMessage" xml:space="preserve">
+    <value>哈希搜索仅适用于在 HC Player 中打开的本地视频文件。</value>
+  </data>
+  <data name="MainPageDynOpenSubsHashReadError" xml:space="preserve">
+    <value>读取视频文件失败，无法计算标识符。</value>
+  </data>
+  <data name="MainPageDynOpenSubsHashOpenError" xml:space="preserve">
+    <value>打开文件失败，无法计算标识符。</value>
+  </data>
+  <data name="MainPageDynOpenSubsSearchErrorTitle" xml:space="preserve">
+    <value>搜索字幕失败</value>
+  </data>
+  <data name="MainPageDynOpenSubsSearching" xml:space="preserve">
+    <value>正在搜索在线字幕…</value>
+  </data>
+  <data name="MainPageDynOpenSubsApiError" xml:space="preserve">
+    <value>OpenSubtitles 拒绝了该请求。</value>
+  </data>
+  <data name="MainPageDynOpenSubsNoResultsTitle" xml:space="preserve">
+    <value>未找到字幕</value>
+  </data>
+  <data name="MainPageDynOpenSubsNoResultsMessage" xml:space="preserve">
+    <value>所选语言下没有找到该文件的字幕。</value>
+  </data>
+  <data name="MainPageDynOpenSubsChooseResult" xml:space="preserve">
+    <value>选择字幕。与当前文件完全匹配的结果会排在最前。</value>
+  </data>
+  <data name="MainPageDynOpenSubsUntitled" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="MainPageDynOpenSubsTrusted" xml:space="preserve">
+    <value>可信</value>
+  </data>
+  <data name="MainPageDynOpenSubsHI" xml:space="preserve">
+    <value>SDH</value>
+  </data>
+  <data name="MainPageDynOpenSubsResultsTitle" xml:space="preserve">
+    <value>找到的字幕</value>
+  </data>
+  <data name="MainPageDynOpenSubsDownload" xml:space="preserve">
+    <value>下载并加载</value>
+  </data>
+  <data name="MainPageDynOpenSubsPasswordInfo" xml:space="preserve">
+    <value>输入 OpenSubtitles.com 密码。若保持下方选项启用，密码将由 Windows 凭据管理器保护，HC Player 下次会自动登录。</value>
+  </data>
+  <data name="MainPageDynOpenSubsKeepSignedIn" xml:space="preserve">
+    <value>在这台电脑上保持登录</value>
+  </data>
+  <data name="MainPageDynOpenSubsPassword" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="MainPageDynOpenSubsLogin" xml:space="preserve">
+    <value>登录并下载</value>
+  </data>
+  <data name="MainPageDynOpenSubsLoginErrorTitle" xml:space="preserve">
+    <value>登录失败</value>
+  </data>
+  <data name="MainPageDynOpenSubsPasswordRequired" xml:space="preserve">
+    <value>下载字幕需要输入密码。</value>
+  </data>
+  <data name="MainPageDynOpenSubsLoginErrorMessage" xml:space="preserve">
+    <value>检查用户名、密码与 API 密钥。</value>
+  </data>
+  <data name="MainPageDynOpenSubsNoToken" xml:space="preserve">
+    <value>OpenSubtitles 未返回身份验证令牌。</value>
+  </data>
+  <data name="MainPageDynOpenSubsDownloadErrorTitle" xml:space="preserve">
+    <value>下载失败</value>
+  </data>
+  <data name="MainPageDynOpenSubsDownloadErrorMessage" xml:space="preserve">
+    <value>OpenSubtitles 未授权本次字幕下载。</value>
+  </data>
+  <data name="MainPageDynOpenSubsNoDownloadLink" xml:space="preserve">
+    <value>OpenSubtitles 的响应中没有下载链接。</value>
+  </data>
+  <data name="MainPageDynOpenSubsFileDownloadError" xml:space="preserve">
+    <value>字幕文件传输失败。</value>
+  </data>
+  <data name="MainPageDynOpenSubsEmptyFile" xml:space="preserve">
+    <value>下载的字幕文件为空。</value>
+  </data>
+  <data name="MainPageDynOpenSubsSaveErrorTitle" xml:space="preserve">
+    <value>保存字幕失败</value>
+  </data>
+  <data name="MainPageDynOpenSubsSaveErrorMessage" xml:space="preserve">
+    <value>HC Player 未能将字幕保存到视频同目录或应用私有文件夹中。</value>
+  </data>
+  <data name="MainPageDynOpenSubsLoadErrorTitle" xml:space="preserve">
+    <value>字幕已下载但未加载</value>
+  </data>
+  <data name="MainPageDynOpenSubsLoaded" xml:space="preserve">
+    <value>已加载在线字幕</value>
+  </data>
+  <data name="MainPageDynOpenSubsUnknownError" xml:space="preserve">
+    <value>连接 OpenSubtitles 时发生了意外错误。</value>
+  </data>
+
+  <data name="SettingsOnlineSubtitlesTitle.Text" xml:space="preserve">
+    <value>在线字幕</value>
+  </data>
+  <data name="SettingsOnlineSubtitlesDescription.Text" xml:space="preserve">
+    <value>允许通过 OpenSubtitles 搜索和下载字幕</value>
+  </data>
+  <data name="SettingsOnlineSubtitlesConfigure.Content" xml:space="preserve">
+    <value>配置 OpenSubtitles…</value>
+  </data>
+
+  <data name="SettingsYouTubeSection.Text" xml:space="preserve">
+    <value>YouTube</value>
+  </data>
+  <data name="SettingsSponsorBlockTitle.Text" xml:space="preserve">
+    <value>SponsorBlock</value>
+  </data>
+  <data name="SettingsSponsorBlockDescription.Text" xml:space="preserve">
+    <value>自动跳过赞助片段，并在 YouTube 进度条上标出彩色分段</value>
+  </data>
+  <data name="SettingsYouTubeCommentsTitle.Text" xml:space="preserve">
+    <value>YouTube 评论</value>
+  </data>
+  <data name="SettingsYouTubeCommentsDescription.Text" xml:space="preserve">
+    <value>在原生面板中显示 YouTube 评论与直播聊天</value>
+  </data>
+  <data name="SettingsYouTubeApiKeyLabel.Text" xml:space="preserve">
+    <value>YouTube Data API 密钥</value>
+  </data>
+  <data name="SettingsYouTubeApiKeyHint.Text" xml:space="preserve">
+    <value>该密钥仅用于获取公开评论与直播聊天，并保存在 HC Player 本地设置中</value>
+  </data>
+  <data name="MainPageYouTubeCommentsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>YouTube 评论/直播聊天</value>
+  </data>
+  <data name="MainPageYouTubeCommentsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>YouTube 评论</value>
+  </data>
+  <data name="YouTubeCommentsHeaderTitle.Text" xml:space="preserve">
+    <value>YouTube 评论</value>
+  </data>
+  <data name="YouTubeCommentsHeaderSubtitle.Text" xml:space="preserve">
+    <value>当前视频的公开评论</value>
+  </data>
+  <data name="YouTubeCommentsSortRelevant.Content" xml:space="preserve">
+    <value>热门评论</value>
+  </data>
+  <data name="YouTubeCommentsSortRecent.Content" xml:space="preserve">
+    <value>最新评论</value>
+  </data>
+  <data name="YouTubeCommentsRefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>刷新评论</value>
+  </data>
+  <data name="YouTubeCommentsCloseButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="YouTubeCommentsLoadingText.Text" xml:space="preserve">
+    <value>正在加载评论…</value>
+  </data>
+  <data name="YouTubeCommentsLoadMoreButton.Content" xml:space="preserve">
+    <value>加载更多</value>
+  </data>
+  <data name="YouTubeCommentsApiGenericError" xml:space="preserve">
+    <value>YouTube 拒绝了评论请求</value>
+  </data>
+  <data name="YouTubeCommentsDisabled" xml:space="preserve">
+    <value>该视频已关闭评论</value>
+  </data>
+  <data name="YouTubeCommentsUnknownAuthor" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="YouTubeCommentsRepliesPrefix" xml:space="preserve">
+    <value>回复</value>
+  </data>
+  <data name="YouTubeCommentsMissingApiKey" xml:space="preserve">
+    <value>在“设置 &gt; 媒体 &gt; YouTube”中配置 YouTube Data API 密钥</value>
+  </data>
+  <data name="YouTubeCommentsNoVideo" xml:space="preserve">
+    <value>打开 YouTube 视频以查看评论</value>
+  </data>
+  <data name="YouTubeCommentsEmpty" xml:space="preserve">
+    <value>该视频没有公开评论</value>
+  </data>
+  <data name="YouTubeCommentsNetworkError" xml:space="preserve">
+    <value>暂时无法访问 YouTube 评论</value>
+  </data>
+
+  <data name="YouTubeCommentsLikesPrefix" xml:space="preserve">
+    <value>赞</value>
+  </data>
+
+  <data name="YouTubeCommentsSecondAgoSingular" xml:space="preserve"><value>{0} 秒前</value></data>
+  <data name="YouTubeCommentsSecondAgoPlural" xml:space="preserve"><value>{0} 秒前</value></data>
+  <data name="YouTubeCommentsMinuteAgoSingular" xml:space="preserve"><value>{0} 分钟前</value></data>
+  <data name="YouTubeCommentsMinuteAgoPlural" xml:space="preserve"><value>{0} 分钟前</value></data>
+  <data name="YouTubeCommentsHourAgoSingular" xml:space="preserve"><value>{0} 小时前</value></data>
+  <data name="YouTubeCommentsHourAgoPlural" xml:space="preserve"><value>{0} 小时前</value></data>
+
+  <data name="YouTubeCommentsEdited" xml:space="preserve"><value>（已编辑）</value></data>
+
+  <data name="YouTubeCommentsViewRepliesPrefix" xml:space="preserve"><value>查看</value></data>
+  <data name="YouTubeCommentsReplySingular" xml:space="preserve"><value>条回复</value></data>
+  <data name="YouTubeCommentsReplyPlural" xml:space="preserve"><value>条回复</value></data>
+  <data name="YouTubeCommentsLoadMoreReplies" xml:space="preserve"><value>加载更多回复</value></data>
+  <data name="YouTubeCommentsHideReplies" xml:space="preserve"><value>隐藏回复</value></data>
+  <data name="YouTubeCommentsLoadingReplies" xml:space="preserve"><value>正在加载回复…</value></data>
+  <data name="YouTubeCommentsRetryReplies" xml:space="preserve"><value>重试加载回复</value></data>
+  <data name="YouTubeCommentsRepliesUnavailable" xml:space="preserve"><value>暂时无法查看回复</value></data>
+  <data name="YouTubeCommentsRepliesNetworkError" xml:space="preserve"><value>暂时无法加载回复</value></data>
+
+  <data name="YouTubeCommentsHeaderTitleText" xml:space="preserve"><value>YouTube 评论</value></data>
+  <data name="YouTubeCommentsHeaderSubtitleText" xml:space="preserve"><value>当前视频的公开评论</value></data>
+  <data name="YouTubeCommentsLoadingTextValue" xml:space="preserve"><value>正在加载评论…</value></data>
+  <data name="YouTubeLiveChatHeaderTitle" xml:space="preserve"><value>直播聊天</value></data>
+  <data name="YouTubeLiveChatHeaderSubtitle" xml:space="preserve"><value>当前直播的消息</value></data>
+  <data name="YouTubeLiveChatLoading" xml:space="preserve"><value>正在连接直播聊天…</value></data>
+  <data name="YouTubeLiveChatWaiting" xml:space="preserve"><value>等待新的聊天消息…</value></data>
+  <data name="YouTubeLiveChatEnded" xml:space="preserve"><value>直播已结束</value></data>
+  <data name="YouTubeLiveChatNetworkError" xml:space="preserve"><value>暂时无法访问直播聊天</value></data>
+  <data name="YouTubeLiveChatOwner" xml:space="preserve"><value>频道主</value></data>
+  <data name="YouTubeLiveChatModerator" xml:space="preserve"><value>管理员</value></data>
+  <data name="YouTubeLiveChatMember" xml:space="preserve"><value>会员</value></data>
+  <data name="ShortcutAction075.Text" xml:space="preserve">
+    <value>打开/关闭着色器面板</value>
+  </data>
+  <data name="ShortcutAction076.Text" xml:space="preserve">
+    <value>按住时以 2× 速度播放，松开恢复 1×</value>
+  </data>
+  <data name="ShortcutKeyHoldSpace.Text" xml:space="preserve">
+    <value>按住空格</value>
+  </data>
+  <data name="ShortcutAction074.Text" xml:space="preserve">
+    <value>打开/关闭 YouTube 面板</value>
+  </data>
+
+  <data name="SettingsDyn_33889CCB" xml:space="preserve"><value>正在检查…</value></data>
+  <data name="SettingsDyn_9C43D581" xml:space="preserve"><value>检查更新</value></data>
+  <data name="SettingsDyn_2B8B8FB5" xml:space="preserve"><value>检查更新失败</value></data>
+  <data name="SettingsDyn_5BCDC5DA" xml:space="preserve"><value>暂时无法连接 GitHub，稍后再试。</value></data>
+  <data name="SettingsDyn_46965F4E" xml:space="preserve"><value>无法解析来自 GitHub 的响应。</value></data>
+  <data name="SettingsDyn_9854B044" xml:space="preserve"><value>有可用更新</value></data>
+  <data name="SettingsDyn_CEFD1183" xml:space="preserve"><value> 已发布。已在 GitHub 上打开发布页面。</value></data>
+  <data name="SettingsDyn_24CA078C" xml:space="preserve"><value> 已发布，但未能自动打开浏览器。</value></data>
+  <data name="SettingsDyn_BF4C9DF1" xml:space="preserve"><value>HC Player 已是最新版本</value></data>
+  <data name="SettingsDyn_ACF69D86" xml:space="preserve"><value>当前使用的是最新版本的 HC Player。</value></data>
+  <data name="SettingsDyn_96C39E8C" xml:space="preserve"><value>较新版本</value></data>
+  <data name="SettingsDyn_29ABD555" xml:space="preserve"><value>当前版本高于 GitHub 上已发布的版本。已发布版本：</value></data>
+  <data name="MediaBadgeImporting" xml:space="preserve"><value>正在导入标识…</value></data>
+  <data name="PlaylistWebLimitNotice" xml:space="preserve"><value>YouTube 播放列表单次最多添加 30 个视频</value></data>
+  <data name="PlaylistMaximumNotice" xml:space="preserve"><value>队列已达到 1000 项上限，部分项目未能加入</value></data>
+  <data name="ContextMenuDynPlaylistWindow" xml:space="preserve"><value>正在显示 {0}–{1}（共 {2}）</value></data>
+  <data name="ContextMenuDynOpenFullQueue" xml:space="preserve"><value>打开完整队列</value></data>
+  <data name="MainPageDynSponsorBlockSponsor" xml:space="preserve">
+    <value>赞助片段</value>
+  </data>
+  <data name="MainPageDynSponsorBlockIntro" xml:space="preserve">
+    <value>片头</value>
+  </data>
+  <data name="MainPageDynSponsorBlockOutro" xml:space="preserve">
+    <value>片尾</value>
+  </data>
+  <data name="MainPageDynSponsorBlockInteraction" xml:space="preserve">
+    <value>互动提醒</value>
+  </data>
+  <data name="MainPageDynSponsorBlockSelfPromo" xml:space="preserve">
+    <value>自我推广</value>
+  </data>
+  <data name="MainPageDynSponsorBlockMusicOfftopic" xml:space="preserve">
+    <value>非音乐片段</value>
+  </data>
+  <data name="MainPageDynSponsorBlockPreview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="MainPageDynSponsorBlockFiller" xml:space="preserve">
+    <value>填充内容</value>
+  </data>
+  <data name="CropMenuTitle" xml:space="preserve">
+    <value>裁剪</value>
+  </data>
+  <data name="CropTitle.Text" xml:space="preserve">
+    <value>裁剪</value>
+  </data>
+  <data name="CropOriginal" xml:space="preserve">
+    <value>原始</value>
+  </data>
+  <data name="CropOsdPrefix" xml:space="preserve">
+    <value>裁剪：</value>
+  </data>
+  <data name="ShortcutCropHelp.Text" xml:space="preserve">
+    <value>如需裁剪画面，右键点击视频并选择“平移缩放 &gt; 裁剪”；选择“原始”可恢复完整画面</value>
+  </data>
+  <data name="ShortcutCropCycle.Text" xml:space="preserve">
+    <value>下一个/上一个裁剪预设</value>
+  </data>
+  <data name="MainPageDynMinimalBack10" xml:space="preserve">
+    <value>后退 10 秒</value>
+  </data>
+  <data name="MainPageDynMinimalForward10" xml:space="preserve">
+    <value>快进 10 秒</value>
+  </data>
+  <data name="SettingsSkipIntroTitle.Text" xml:space="preserve">
+    <value>跳过片头与片尾</value>
+  </data>
+  <data name="SettingsSkipIntroDescription.Text" xml:space="preserve">
+    <value>当章节标识出片头或片尾时显示按钮，持续 7 秒</value>
+  </data>
+  <data name="IntroSkipButton" xml:space="preserve">
+    <value>跳过片头</value>
+  </data>
+  <data name="EndingSkipButton" xml:space="preserve">
+    <value>跳过片尾</value>
+  </data>
+  <data name="IntroSkipNextEpisode" xml:space="preserve">
+    <value>下一集</value>
+  </data>
+  <data name="SettingsContextMenuStyleTitle.Text" xml:space="preserve"><value>右键菜单样式</value></data>
+  <data name="SettingsContextMenuStyleDescription.Text" xml:space="preserve"><value>设定右键菜单的外观</value></data>
+  <data name="SettingsContextMenuStyleHC.Content" xml:space="preserve"><value>HC Player</value></data>
+  <data name="SettingsContextMenuStyleWindows.Content" xml:space="preserve"><value>Windows 经典</value></data>
+  <data name="PlaylistSearchBox.PlaceholderText" xml:space="preserve"><value>搜索队列</value></data>
+  <data name="PlaylistSearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>搜索队列</value></data>
+  <data name="PlaylistSearchEmptyLabel" xml:space="preserve"><value>队列中没有匹配项</value></data>
+  <data name="PlaylistSearchReorderHint" xml:space="preserve"><value>清除搜索后可重新排序</value></data>
+  <data name="SettingsUpdateNewerVersionTitle" xml:space="preserve"><value>较新版本</value></data>
+  <data name="SettingsAboutInterfaceInfo" xml:space="preserve"><value>界面：WinUI 3 / Windows App SDK 2.4.0</value></data>
+  <data name="SettingsXboxControllerTitle.Text" xml:space="preserve">
+    <value>Xbox 手柄</value>
+  </data>
+  <data name="SettingsXboxControllerDescription.Text" xml:space="preserve">
+    <value>使用兼容 Xbox 的手柄控制播放</value>
+  </data>
+  <data name="SettingsGamepadChoiceTitle.Text" xml:space="preserve"><value>选择选项</value></data>
+  <data name="SettingsGamepadChoiceConfirm.Content" xml:space="preserve"><value>确认</value></data>
+  <data name="SettingsGamepadChoiceCancel.Content" xml:space="preserve"><value>取消</value></data>
+  <data name="MainPageDynOpenSubsCannotConsumeService" xml:space="preserve"><value>当前账号无法使用此服务。</value></data>
+  <data name="Anime4KOsdMode" xml:space="preserve"><value>模式 </value></data>
+  <data name="Anime4KOsdDisabled" xml:space="preserve"><value>Anime4K 已停用</value></data>
+  <data name="Anime4KOsdProfile" xml:space="preserve"><value>预设 </value></data>
+  <data name="Anime4KOsdProfileUnavailable" xml:space="preserve"><value> 不可用。</value></data>
+  <data name="Anime4KOsdFailed" xml:space="preserve"><value>更改 Anime4K 失败。</value></data>
+  <data name="Anime4KOsdUnavailable" xml:space="preserve"><value>Anime4K 不可用：需先导入所需着色器。</value></data>
+  <data name="Anime4KShortcutsHint.Text" xml:space="preserve"><value>Ctrl+F8：开/关 • Ctrl+F9/F10：上一个/下一个模式 • Ctrl+Shift+F8：Fast/HQ</value></data>
+  <data name="ShadersLauncherTitle.Text" xml:space="preserve"><value>着色器与 Anime4K</value></data>
+  <data name="ShadersLauncherDescription.Text" xml:space="preserve"><value>在独立面板中导入和管理着色器</value></data>
+  <data name="ShadersLauncherOpen.Content" xml:space="preserve"><value>打开面板</value></data>
+  <data name="ShadersPanelBack.Content" xml:space="preserve"><value>← 返回设置</value></data>
+  <data name="ShadersPanelTitle.Text" xml:space="preserve"><value>着色器</value></data>
+  <data name="ShadersPanelClose.ToolTipService.ToolTip" xml:space="preserve"><value>关闭</value></data>
+  <data name="ShadersPanelLoadError" xml:space="preserve"><value>打开着色器面板失败。</value></data>
+  <data name="MainPageDynOpenSubsForbidden" xml:space="preserve"><value>OpenSubtitles 不允许该操作。检查账号权限、API 密钥与下载配额。</value></data>
+  <data name="MainPageDynOpenSubsUnauthorized" xml:space="preserve"><value>OpenSubtitles 未授权访问。检查账号、密码与 API 密钥后重试。</value></data>
+  <data name="SettingsHomeRecentSection.Text" xml:space="preserve">
+    <value>主界面</value>
+  </data>
+  <data name="SettingsHomeRecentTitle.Text" xml:space="preserve">
+    <value>显示最近媒体</value>
+  </data>
+  <data name="SettingsHomeRecentDescription.Text" xml:space="preserve">
+    <value>在主界面显示最近播放的 3 个文件或链接</value>
+  </data>
+  <data name="NativeHomeRecentHeading" xml:space="preserve">
+    <value>最近媒体</value>
+  </data>
+  <data name="LanguageJaJP.Content" xml:space="preserve">
+    <value>日本語 (日本)</value>
+  </data>
+  <data name="SettingsContextRecentTitle.Text" xml:space="preserve">
+    <value>在右键菜单中显示最近媒体</value>
+  </data>
+  <data name="SettingsContextRecentDescription.Text" xml:space="preserve">
+    <value>在右键菜单中显示最近播放的文件与链接</value>
+  </data>
+  <data name="SettingsClearRecentTitle.Text" xml:space="preserve">
+    <value>清除最近媒体记录</value>
+  </data>
+  <data name="SettingsClearRecentDescription.Text" xml:space="preserve">
+    <value>移除记录的文件与链接，不改动已保存的续播位置</value>
+  </data>
+  <data name="SettingsClearRecentButton.Text" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="SettingsClearRecentConfirmTitle" xml:space="preserve">
+    <value>要清除最近媒体记录吗？</value>
+  </data>
+  <data name="SettingsClearRecentConfirmMessage" xml:space="preserve">
+    <value>文件与链接将从最近媒体记录中移除，包括主界面上的卡片。已保存的续播位置不会删除。</value>
+  </data>
+  <data name="SettingsClearRecentConfirmPrimary" xml:space="preserve">
+    <value>清除记录</value>
+  </data>
+  <data name="SettingsClearRecentConfirmCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ShadersPanelMoreOptionsTooltip" xml:space="preserve">
+    <value>更多着色器选项</value>
+  </data>
+  <data name="LanguageRuRU.Content" xml:space="preserve">
+    <value>Русский (Россия)</value>
+  </data>
+  <data name="ContextMenuDynMoreTracksRange" xml:space="preserve">
+    <value>更多轨道（{0}–{1}）</value>
+  </data>
+  <data name="Video360Title.Text" xml:space="preserve">
+    <value>360° 视频</value>
+  </data>
+  <data name="Video360Description.Text" xml:space="preserve">
+    <value>仅对当前视频启用：拖动可环视；Ctrl + 滚轮调整视野。下一个文件会以普通模式开始</value>
+  </data>
+  <data name="Video360EnableName" xml:space="preserve">
+    <value>启用 360° 视频</value>
+  </data>
+  <data name="Video360ProjectionLabel.Text" xml:space="preserve">
+    <value>视频格式</value>
+  </data>
+  <data name="Video360Projection0.Content" xml:space="preserve">
+    <value>360° 等距圆柱</value>
+  </data>
+  <data name="Video360Projection1.Content" xml:space="preserve">
+    <value>双鱼眼</value>
+  </data>
+  <data name="Video360Projection2.Content" xml:space="preserve">
+    <value>180° 立体（左右）</value>
+  </data>
+  <data name="Video360Projection3.Content" xml:space="preserve">
+    <value>180° 等距圆柱</value>
+  </data>
+  <data name="Video360Projection4.Content" xml:space="preserve">
+    <value>360° 立体（上下）</value>
+  </data>
+  <data name="Video360Projection5.Content" xml:space="preserve">
+    <value>圆柱</value>
+  </data>
+  <data name="Video360Projection6.Content" xml:space="preserve">
+    <value>EAC 立方体贴图</value>
+  </data>
+  <data name="Video360Projection7.Content" xml:space="preserve">
+    <value>立体 EAC 立方体贴图</value>
+  </data>
+  <data name="Video360EyeLabel.Text" xml:space="preserve">
+    <value>立体视图</value>
+  </data>
+  <data name="Video360Eye0.Content" xml:space="preserve">
+    <value>左眼</value>
+  </data>
+  <data name="Video360Eye1.Content" xml:space="preserve">
+    <value>右眼</value>
+  </data>
+  <data name="Video360Eye2.Content" xml:space="preserve">
+    <value>左右并列</value>
+  </data>
+  <data name="Video360QualityLabel.Text" xml:space="preserve">
+    <value>投影质量</value>
+  </data>
+  <data name="Video360Quality0.Content" xml:space="preserve">
+    <value>线性（更省资源）</value>
+  </data>
+  <data name="Video360FovLabel.Text" xml:space="preserve">
+    <value>视野（度）</value>
+  </data>
+  <data name="Video360SensitivityLabel.Text" xml:space="preserve">
+    <value>鼠标灵敏度</value>
+  </data>
+  <data name="Video360InvertLabel.Text" xml:space="preserve">
+    <value>反转垂直方向</value>
+  </data>
+  <data name="Video360Reset.Content" xml:space="preserve">
+    <value>重置视角</value>
+  </data>
+  <data name="Video360Immediate.Text" xml:space="preserve">
+    <value>更改立即生效。格式与偏好会被保存；启用状态仅对当前视频有效</value>
+  </data>
+  <data name="Video360MenuTitle.Text" xml:space="preserve">
+    <value>360° 视频</value>
+  </data>
+  <data name="Video360MenuEnable" xml:space="preserve">
+    <value>启用 360° 模式</value>
+  </data>
+  <data name="Video360MenuCenter.Text" xml:space="preserve">
+    <value>重置视角</value>
+  </data>
+  <data name="Video360NoVideo" xml:space="preserve">
+    <value>启用 360° 模式前需先打开视频</value>
+  </data>
+  <data name="Video360MissingShader" xml:space="preserve">
+    <value>360° 视频资源缺失或已损坏。重新安装 HC Player</value>
+  </data>
+  <data name="Video360DuplicateShader" xml:space="preserve">
+    <value>另一个 mpv360 副本正在生效，需先停用后才能在 HC Player 中启用 360° 模式</value>
+  </data>
+  <data name="Video360Unsupported" xml:space="preserve">
+    <value>当前播放库或渲染器不支持 360° 模式</value>
+  </data>
+  <data name="Video360InvalidOptions" xml:space="preserve">
+    <value>检查 360° 格式、视野与灵敏度</value>
+  </data>
+  <data name="Video360OptionsFailed" xml:space="preserve">
+    <value>应用或保存 360° 视频偏好失败</value>
+  </data>
+  <data name="Video360InvalidShader" xml:space="preserve">
+    <value>360° 视频资源不兼容或已损坏。重新安装 HC Player</value>
+  </data>
+  <data name="Video360MenuDisable" xml:space="preserve">
+    <value>停用 360° 模式</value>
+  </data>
+  <data name="ThemeModeSystem.Text" xml:space="preserve">
+    <value>跟随系统设置</value>
+  </data>
+  <data name="ThemeModeLight.Text" xml:space="preserve">
+    <value>使用浅色模式</value>
+  </data>
+  <data name="ThemeModeDark.Text" xml:space="preserve">
+    <value>使用深色模式</value>
+  </data>
+  <data name="ContextMenuOpenNetworkMedia.Text" xml:space="preserve">
+    <value>打开网络媒体…</value>
+  </data>
+  <data name="NetworkMediaTitle" xml:space="preserve">
+    <value>打开网络媒体</value>
+  </data>
+  <data name="NetworkMediaPath" xml:space="preserve">
+    <value>文件路径（SMB）</value>
+  </data>
+  <data name="NetworkMediaOpen" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="NetworkMediaInvalidPath" xml:space="preserve">
+    <value>输入 SMB 共享中文件的完整路径。</value>
+  </data>
+  <data name="NetworkMediaBusy" xml:space="preserve">
+    <value>等待上一次尝试完成后，再点击“打开”。</value>
+  </data>
+  <data name="NetworkMediaChecking" xml:space="preserve">
+    <value>正在检查文件访问权限…</value>
+  </data>
+  <data name="NetworkMediaAccessDenied" xml:space="preserve">
+    <value>拒绝访问。在 Windows 文件资源管理器中连接该共享后重试。</value>
+  </data>
+  <data name="NetworkMediaUnavailable" xml:space="preserve">
+    <value>打开文件失败。检查路径，确认服务器可用。</value>
+  </data>
+</root>
