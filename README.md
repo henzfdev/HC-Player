@@ -128,10 +128,10 @@ while normal users can control the most important features directly from the nat
 The light theme shows Blu-ray title selection. The dark theme shows audio track selection.
 
 <p align="center">
-  <img src="HC%20Player/Assets/Screenshots/menu-light.png"
+  <img src="HC%20Player/Assets/Screenshots/context-menu-light.png"
        width="49%"
        alt="HC Player light context menu with Blu-ray titles">
-  <img src="HC%20Player/Assets/Screenshots/menu-dark.png"
+  <img src="HC%20Player/Assets/Screenshots/context-menu-dark.png"
        width="49%"
        alt="HC Player dark context menu with audio tracks">
 </p>
