@@ -58,10 +58,6 @@ HC Player exposes advanced playback features without requiring the user to manua
 - Anime4K shader support
 - Advanced color and presentation controls
 
-### Dedicated Picture-in-Picture
-
-HC Player includes its own **Picture-in-Picture mode**, integrated directly into the player interface, with compact playback controls and seamless return to the main window.
-
 ### Cast to TV
 
 Cast local videos to compatible **Google Cast** and **DLNA** devices on the same network. Enable **Cast to TV** in **Settings → Playback**, then open a video and select a device from the Cast menu. In Minimal mode, the Cast menu is under **More controls**.
