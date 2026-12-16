@@ -146,7 +146,7 @@ Search the playlist, play an item directly, or drag items to reorder the queue.
 
 Switch to a small playback window with its own controls and return to the main window when you’re ready.
 
-![Animation demonstrating Picture-in-Picture in HC Player](HC%20Player/Assets/Screenshots/picture-in-picture.gif)
+https://github.com/user-attachments/assets/dabde7bf-bbae-47b7-96a7-1444186f1aa9
 
 ### DVD and Blu-ray disc menus
 
