@@ -13,10 +13,12 @@ HC Player was created for users who want the playback quality and flexibility of
 Instead of simply wrapping mpv in another generic frontend, HC Player integrates advanced playback features directly into a modern Windows experience.
 
 <p align="center">
-  <img src="HC%20Player/Assets/Screenshots/player-light.png"
+  <img src="HC%20Player/Assets/Screenshots/full-bar-thumbnails.png"
        width="100%"
-       alt="HC Player main interface">
+       alt="HC Player full control bar with a video thumbnail above the timeline">
 </p>
+
+*Full control bar with a thumbnail preview when hovering over the timeline.*
 
 ## Why HC Player?
 
@@ -52,6 +54,14 @@ HC Player exposes advanced playback features without requiring the user to manua
 ### Dedicated Picture-in-Picture
 
 HC Player includes its own **Picture-in-Picture mode**, integrated directly into the player interface, with compact playback controls and seamless return to the main window.
+
+### Cast to TV
+
+Cast local videos to compatible **Google Cast** and **DLNA** devices on the same network. Enable **Cast to TV** in **Settings → Playback**, then open a video and select a device from the Cast menu. In Minimal mode, the Cast menu is under **More controls**.
+
+### 360° video
+
+Open **360° video** from the context menu to explore panoramic footage. Drag the video to look around and use **Ctrl + mouse wheel** to adjust the field of view. Projection options include 360° and 180° equirectangular video.
 
 ### Powerful subtitle support
 
@@ -108,11 +118,11 @@ while normal users can control the most important features directly from the nat
 
 **yt-dlp and Deno are optional integrations and are not bundled with the HC Player installer.**
 
-## Screenshots
+## Screenshots and demos
 
-### Native interface
+### Native menus
 
-HC Player integrates advanced playback controls directly into a native Windows interface.
+The light theme shows Blu-ray title selection. The dark theme shows audio track selection.
 
 <p align="center">
   <img src="HC%20Player/Assets/Screenshots/menu-light.png"
@@ -123,9 +133,35 @@ HC Player integrates advanced playback controls directly into a native Windows i
        alt="HC Player navigation menu in dark theme">
 </p>
 
-<p align="center">
-  <sub>Native menus in light and dark themes</sub>
-</p>
+### Compact control bar
+
+The compact bar keeps the timeline, playback controls, volume, and subtitles along the bottom edge of the window.
+
+![HC Player compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png)
+
+### Floating control bar
+
+The floating bar overlays the video with playback controls and a timeline segmented by chapter.
+
+![Floating control bar over a video with a segmented chapter timeline](HC%20Player/Assets/Screenshots/floating-bar.png)
+
+### Playback queue
+
+Search the playlist, play an item directly, or drag items to reorder the queue.
+
+![Playback queue with a search field and drag handles](HC%20Player/Assets/Screenshots/playlist.png)
+
+### Picture-in-Picture
+
+Switch to a small playback window with its own controls and return to the main window when you’re ready.
+
+![Animation demonstrating Picture-in-Picture in HC Player](HC%20Player/Assets/Screenshots/picture-in-picture.gif)
+
+### DVD and Blu-ray disc menus
+
+Navigate interactive DVD and Blu-ray menus with the mouse or keyboard. Press **Ctrl+M** to open the DVD menu or restart Blu-ray playback in menu mode. Some Blu-ray discs use BD-J menus that require Java.
+
+![Animation demonstrating navigation in an interactive Blu-ray disc menu](HC%20Player/Assets/Screenshots/blu-ray-menu.gif)
 
 ### Media information
 
@@ -164,13 +200,18 @@ Portable distribution is not included in the HC Player 1.0 public release.
 
 ## Languages
 
-- Português (Brasil)
+Choose your interface language in **Settings → Interface → Language**.
+
 - English (United States)
+- Português (Brasil)
+- Español (España)
+- 日本語
+- Русский
+- 简体中文
 
 ## Requirements
 
-- Windows 11
-- Windows 10 version 1809 or later
+- Windows 11 (build 22000 or later)
 - x64 processor
 
 ## Open Source
