@@ -13,12 +13,19 @@ HC Player was created for users who want the playback quality and flexibility of
 Instead of simply wrapping mpv in another generic frontend, HC Player integrates advanced playback features directly into a modern Windows experience.
 
 <p align="center">
-  <img src="HC%20Player/Assets/Screenshots/full-bar-thumbnails.png"
+  <img src="HC%20Player/Assets/Screenshots/floating-bar.png"
        width="100%"
-       alt="HC Player full control bar with a video thumbnail above the timeline">
+       alt="HC Player floating control bar with a segmented chapter timeline">
 </p>
 
-*Full control bar with a thumbnail preview when hovering over the timeline.*
+*Floating controls with chapter markers.*
+
+## Playback bars
+
+| Full bar | Compact bar |
+| --- | --- |
+| ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) |
+| Preview frames on the timeline. | Essential playback controls in less space. |
 
 ## Why HC Player?
 
@@ -50,10 +57,6 @@ HC Player exposes advanced playback features without requiring the user to manua
 - Custom GLSL shaders
 - Anime4K shader support
 - Advanced color and presentation controls
-
-### Dedicated Picture-in-Picture
-
-HC Player includes its own **Picture-in-Picture mode**, integrated directly into the player interface, with compact playback controls and seamless return to the main window.
 
 ### Cast to TV
 
@@ -120,30 +123,18 @@ while normal users can control the most important features directly from the nat
 
 ## Screenshots and demos
 
-### Native menus
+### Context menus
 
 The light theme shows Blu-ray title selection. The dark theme shows audio track selection.
 
 <p align="center">
   <img src="HC%20Player/Assets/Screenshots/menu-light.png"
        width="49%"
-       alt="HC Player navigation menu in light theme">
+       alt="HC Player light context menu with Blu-ray titles">
   <img src="HC%20Player/Assets/Screenshots/menu-dark.png"
        width="49%"
-       alt="HC Player navigation menu in dark theme">
+       alt="HC Player dark context menu with audio tracks">
 </p>
-
-### Compact control bar
-
-The compact bar keeps the timeline, playback controls, volume, and subtitles along the bottom edge of the window.
-
-![HC Player compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png)
-
-### Floating control bar
-
-The floating bar overlays the video with playback controls and a timeline segmented by chapter.
-
-![Floating control bar over a video with a segmented chapter timeline](HC%20Player/Assets/Screenshots/floating-bar.png)
 
 ### Playback queue
 
@@ -195,8 +186,6 @@ The installer provides:
 - Optional Desktop shortcut
 - Clean installation and uninstall behavior
 - Required Windows runtime components
-
-Portable distribution is not included in the HC Player 1.0 public release.
 
 ## Languages
 
