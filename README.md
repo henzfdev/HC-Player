@@ -18,7 +18,9 @@ Instead of simply wrapping mpv in another generic frontend, HC Player integrates
        alt="HC Player floating control bar with a segmented chapter timeline">
 </p>
 
-*Floating controls with chapter markers.*
+<p align="center">
+  <sub>Floating controls with chapter markers.</sub>
+</p>
 
 ## Playback bars
 
@@ -60,7 +62,7 @@ HC Player exposes advanced playback features without requiring the user to manua
 
 ### Cast to TV
 
-Cast local videos to compatible **Google Cast** and **DLNA** devices on the same network. Enable **Cast to TV** in **Settings → Playback**, then open a video and select a device from the Cast menu. In Minimal mode, the Cast menu is under **More controls**.
+Cast local videos to compatible **Google Cast** and **DLNA** devices on the same network. Enable **Cast to TV** in **Settings → Playback**, then open a video and select a device from the Cast menu.
 
 ### 360° video
 
@@ -150,7 +152,7 @@ Switch to a small playback window with its own controls and return to the main w
 
 ### DVD and Blu-ray disc menus
 
-Navigate interactive DVD and Blu-ray menus with the mouse or keyboard. Press **Ctrl+M** to open the DVD menu or restart Blu-ray playback in menu mode. Some Blu-ray discs use BD-J menus that require Java.
+Navigate interactive DVD and Blu-ray menus with the mouse or keyboard.
 
 ![Animation demonstrating navigation in an interactive Blu-ray disc menu](HC%20Player/Assets/Screenshots/blu-ray-menu.gif)
 
