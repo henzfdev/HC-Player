@@ -13,12 +13,12 @@ HC Player was created for users who want the playback quality and flexibility of
 Instead of simply wrapping mpv in another generic frontend, HC Player integrates advanced playback features directly into a modern Windows experience.
 
 <p align="center">
-  <img src="HC%20Player/Assets/Screenshots/full-bar-thumbnails.png"
+  <img src="HC%20Player/Assets/Screenshots/floating-bar.png"
        width="100%"
-       alt="HC Player full control bar with a video thumbnail above the timeline">
+       alt="HC Player floating control bar with a segmented chapter timeline">
 </p>
 
-*Full control bar with a thumbnail preview when hovering over the timeline.*
+*Floating control bar with playback controls and a timeline segmented by chapter.*
 
 ## Why HC Player?
 
@@ -139,11 +139,11 @@ The compact bar keeps the timeline, playback controls, volume, and subtitles alo
 
 ![HC Player compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png)
 
-### Floating control bar
+### Full control bar with thumbnail previews
 
-The floating bar overlays the video with playback controls and a timeline segmented by chapter.
+Hover over the timeline to preview a frame before seeking to it.
 
-![Floating control bar over a video with a segmented chapter timeline](HC%20Player/Assets/Screenshots/floating-bar.png)
+![HC Player full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png)
 
 ### Playback queue
 
@@ -195,8 +195,6 @@ The installer provides:
 - Optional Desktop shortcut
 - Clean installation and uninstall behavior
 - Required Windows runtime components
-
-Portable distribution is not included in the HC Player 1.0 public release.
 
 ## Languages
 
