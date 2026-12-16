@@ -191,8 +191,6 @@ The installer provides:
 
 ## Languages
 
-Choose your interface language in **Settings → Interface → Language**.
-
 - English (United States)
 - Português (Brasil)
 - Español (España)
