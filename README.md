@@ -22,13 +22,6 @@ Instead of simply wrapping mpv in another generic frontend, HC Player integrates
   <sub>Floating controls with chapter markers</sub>
 </p>
 
-## Playback bars
-
-| Full bar | Compact bar | Minimal bar |
-| --- | --- | --- |
-| ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) | ![Minimal bar with playback controls and a segmented timeline in one row](HC%20Player/Assets/Screenshots/minimal-bar.png) |
-| Preview frames on the timeline. | Essential playback controls in less space. | Playback controls and timeline in one row. |
-
 ## Why HC Player?
 
 ### Native Windows experience
@@ -124,6 +117,13 @@ while normal users can control the most important features directly from the nat
 **yt-dlp and Deno are optional integrations and are not bundled with the HC Player installer.**
 
 ## Screenshots and demos
+
+### Playback bars
+
+| Full bar | Compact bar | Minimal bar |
+| --- | --- | --- |
+| ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) | ![Minimal bar with playback controls and a segmented timeline in one row](HC%20Player/Assets/Screenshots/minimal-bar.png) |
+| Preview frames on the timeline. | Essential playback controls in less space. | Playback controls and timeline in one row. |
 
 ### Light and dark context menus
 
