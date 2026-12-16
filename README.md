@@ -19,15 +19,15 @@ Instead of simply wrapping mpv in another generic frontend, HC Player integrates
 </p>
 
 <p align="center">
-  <sub>Floating controls with chapter markers.</sub>
+  <sub>Floating controls with chapter markers</sub>
 </p>
 
 ## Playback bars
 
-| Full bar | Compact bar |
-| --- | --- |
-| ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) |
-| Preview frames on the timeline. | Essential playback controls in less space. |
+| Full bar | Compact bar | Minimal bar |
+| --- | --- | --- |
+| ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) | ![Minimal bar with playback controls and a segmented timeline in one row](HC%20Player/Assets/Screenshots/minimal-bar.png) |
+| Preview frames on the timeline. | Essential playback controls in less space. | Playback controls and timeline in one row. |
 
 ## Why HC Player?
 
@@ -125,17 +125,15 @@ while normal users can control the most important features directly from the nat
 
 ## Screenshots and demos
 
-### Context menus
-
-The light theme shows Blu-ray title selection. The dark theme shows audio track selection.
+### Light and dark context menus
 
 <p align="center">
   <img src="HC%20Player/Assets/Screenshots/context-menu-light.png"
        width="49%"
-       alt="HC Player light context menu with Blu-ray titles">
+       alt="HC Player context menu in the light theme">
   <img src="HC%20Player/Assets/Screenshots/context-menu-dark.png"
        width="49%"
-       alt="HC Player dark context menu with audio tracks">
+       alt="HC Player context menu in the dark theme">
 </p>
 
 ### Playback queue
