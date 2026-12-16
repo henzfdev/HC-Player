@@ -18,7 +18,14 @@ Instead of simply wrapping mpv in another generic frontend, HC Player integrates
        alt="HC Player floating control bar with a segmented chapter timeline">
 </p>
 
-*Floating control bar with playback controls and a timeline segmented by chapter.*
+*Floating controls with chapter markers.*
+
+## Playback bars
+
+| Full bar | Compact bar |
+| --- | --- |
+| ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) |
+| Preview frames on the timeline. | Essential playback controls in less space. |
 
 ## Why HC Player?
 
@@ -120,30 +127,18 @@ while normal users can control the most important features directly from the nat
 
 ## Screenshots and demos
 
-### Native menus
+### Context menus
 
 The light theme shows Blu-ray title selection. The dark theme shows audio track selection.
 
 <p align="center">
   <img src="HC%20Player/Assets/Screenshots/menu-light.png"
        width="49%"
-       alt="HC Player navigation menu in light theme">
+       alt="HC Player light context menu with Blu-ray titles">
   <img src="HC%20Player/Assets/Screenshots/menu-dark.png"
        width="49%"
-       alt="HC Player navigation menu in dark theme">
+       alt="HC Player dark context menu with audio tracks">
 </p>
-
-### Compact control bar
-
-The compact bar keeps the timeline, playback controls, volume, and subtitles along the bottom edge of the window.
-
-![HC Player compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png)
-
-### Full control bar with thumbnail previews
-
-Hover over the timeline to preview a frame before seeking to it.
-
-![HC Player full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png)
 
 ### Playback queue
 
