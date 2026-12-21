@@ -3791,7 +3791,8 @@ namespace
 
         if (argumentCount != 3 ||
             (_wcsicmp(arguments[2], L"pt-BR") != 0 &&
-             _wcsicmp(arguments[2], L"en-US") != 0))
+             _wcsicmp(arguments[2], L"en-US") != 0 &&
+             _wcsicmp(arguments[2], L"zh-CN") != 0))
         {
             LocalFree(arguments);
             exitCode = 2;
@@ -3799,7 +3800,8 @@ namespace
         }
 
         std::string const requestedLanguage =
-            _wcsicmp(arguments[2], L"pt-BR") == 0 ? "pt-BR" : "en-US";
+            _wcsicmp(arguments[2], L"pt-BR") == 0 ? "pt-BR" :
+            _wcsicmp(arguments[2], L"zh-CN") == 0 ? "zh-CN" : "en-US";
         LocalFree(arguments);
 
         // Installer language is only an initial preference. Never overwrite a

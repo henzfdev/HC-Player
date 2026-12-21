@@ -40,6 +40,17 @@ namespace
              tag.starts_with(base) &&
              tag[base.size()] == L'-');
     }
+
+    // Traditional Chinese regions keep the English fallback: HC Player only
+    // ships Simplified Chinese, and forcing zh-CN on zh-TW users would be
+    // worse than leaving the interface untouched.
+    bool IsTraditionalChinese(std::wstring const& tag)
+    {
+        return IsLanguage(tag, L"zh-tw") ||
+            IsLanguage(tag, L"zh-hk") ||
+            IsLanguage(tag, L"zh-mo") ||
+            IsLanguage(tag, L"zh-hant");
+    }
 }
 
 namespace hc::localization
@@ -49,13 +60,15 @@ namespace hc::localization
         auto lower = Lower(value);
         if (lower == L"pt-br") return L"pt-BR";
         if (lower == L"en-us") return L"en-US";
+        if (lower == L"zh-cn") return L"zh-CN";
         return L"system";
     }
 
     std::wstring ResolveEffectiveLanguage(std::wstring const& preference)
     {
         auto normalized = NormalizePreference(preference);
-        if (normalized == L"pt-BR" || normalized == L"en-US")
+        if (normalized == L"pt-BR" || normalized == L"en-US" ||
+            normalized == L"zh-CN")
             return normalized;
 
         try
@@ -67,6 +80,8 @@ namespace hc::localization
             {
                 auto tag = Lower(std::wstring{ language.c_str() });
                 if (IsLanguage(tag, L"pt")) return L"pt-BR";
+                if (IsTraditionalChinese(tag)) continue;
+                if (IsLanguage(tag, L"zh")) return L"zh-CN";
                 if (IsLanguage(tag, L"en")) return L"en-US";
             }
         }

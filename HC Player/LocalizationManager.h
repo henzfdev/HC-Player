@@ -5,12 +5,13 @@
 
 namespace hc::localization
 {
-    // Stored UI preference. Supported values: system, pt-BR, en-US.
+    // Stored UI preference. Supported values: system, pt-BR, en-US, zh-CN.
     std::wstring NormalizePreference(std::wstring value);
 
     // Resolves system -> one of the languages currently shipped by HC Player.
-    // Portuguese Windows uses pt-BR; English Windows uses en-US;
-    // every unsupported language falls back to en-US.
+    // Portuguese Windows uses pt-BR; Simplified Chinese Windows uses zh-CN;
+    // English Windows uses en-US; every unsupported language (including
+    // Traditional Chinese) falls back to en-US.
     std::wstring ResolveEffectiveLanguage(std::wstring const& preference);
 
     // Must run before the WinUI App object is created / XAML resources load.
