@@ -125,7 +125,7 @@ while normal users can control the most important features directly from the nat
 | ![Full control bar with a video thumbnail above the timeline](HC%20Player/Assets/Screenshots/full-bar-thumbnails.png) | ![Compact control bar in the light theme](HC%20Player/Assets/Screenshots/player-light.png) | ![Minimal bar with playback controls and a segmented timeline in one row](HC%20Player/Assets/Screenshots/minimal-bar.png) |
 | Preview frames on the timeline. | Essential playback controls in less space. | Playback controls and timeline in one row. |
 
-### Light and dark context menus
+### Native context menu with Acrylic material
 
 <p align="center">
   <img src="HC%20Player/Assets/Screenshots/context-menu-light.png"
